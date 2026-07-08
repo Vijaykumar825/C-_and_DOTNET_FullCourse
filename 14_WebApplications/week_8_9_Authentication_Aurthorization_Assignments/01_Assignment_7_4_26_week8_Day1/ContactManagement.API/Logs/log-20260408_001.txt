@@ -1,0 +1,6 @@
+2026-04-08 15:28:42.848 +05:30 [INF] User profile is available. Using 'C:\Users\Chinna\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-08 15:28:43.835 +05:30 [INF] Now listening on: https://localhost:7022
+2026-04-08 15:28:43.843 +05:30 [INF] Now listening on: http://localhost:5122
+2026-04-08 15:28:44.038 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-08 15:28:44.045 +05:30 [INF] Hosting environment: Development
+2026-04-08 15:28:44.052 +05:30 [INF] Content root path: D:\Training_For_Cognizant\14_WebApplications\week_8_9_Authentication_Aurthorization_Assignments\01_Assignment_7_4_26_week8_Day1\ContactManagement.API

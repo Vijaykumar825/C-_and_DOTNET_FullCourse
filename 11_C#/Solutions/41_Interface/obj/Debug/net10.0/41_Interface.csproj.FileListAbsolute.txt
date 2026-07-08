@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\bin\Debug\net10.0\41_Interface.exe
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\bin\Debug\net10.0\41_Interface.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\bin\Debug\net10.0\41_Interface.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\bin\Debug\net10.0\41_Interface.dll
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\bin\Debug\net10.0\41_Interface.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.dll
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\refint\41_Interface.dll
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\41_Interface.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\41_Interface\obj\Debug\net10.0\ref\41_Interface.dll

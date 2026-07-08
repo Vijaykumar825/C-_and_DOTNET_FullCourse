@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\bin\Debug\net10.0\47_Generic.exe
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\bin\Debug\net10.0\47_Generic.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\bin\Debug\net10.0\47_Generic.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\bin\Debug\net10.0\47_Generic.dll
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\bin\Debug\net10.0\47_Generic.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.dll
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\refint\47_Generic.dll
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\47_Generic.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\47_Generic\obj\Debug\net10.0\ref\47_Generic.dll

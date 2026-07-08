@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.exe
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.deps.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\bin\Debug\net10.0\ExceptionHandiling.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.sourcelink.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\refint\ExceptionHandiling.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ExceptionHandiling.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionExceptionHandiling\ExceptionHandiling\obj\Debug\net10.0\ref\ExceptionHandiling.dll

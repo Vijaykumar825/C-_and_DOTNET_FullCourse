@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\bin\Debug\net10.0\12_SwitchCase.exe
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\bin\Debug\net10.0\12_SwitchCase.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\bin\Debug\net10.0\12_SwitchCase.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\bin\Debug\net10.0\12_SwitchCase.dll
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\bin\Debug\net10.0\12_SwitchCase.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.dll
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\refint\12_SwitchCase.dll
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\12_SwitchCase.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\12_SwitchCase\obj\Debug\net10.0\ref\12_SwitchCase.dll

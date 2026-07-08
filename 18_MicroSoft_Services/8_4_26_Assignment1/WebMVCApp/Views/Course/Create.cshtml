@@ -1,0 +1,38 @@
+@model WebMVCApp.Models.Course
+
+@{
+    ViewData["Title"] = "Add Course";
+}
+
+<div class="container mt-3">
+    <h1>Add New Course</h1>
+    <hr />
+    <div class="row">
+        <div class="col-md-5">
+            <form asp-action="Create">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                
+                <div class="form-group mb-2">
+                    <label class="control-label font-weight-bold">Course Name</label>
+                    <input asp-for="CourseName" class="form-control" placeholder="e.g. DotNet Core" required />
+                </div>
+                
+                <div class="form-group mb-2">
+                    <label class="control-label font-weight-bold">Duration (weeks)</label>
+                    <input asp-for="Duration" type="number" class="form-control" placeholder="e.g. 12" required />
+                    <span asp-validation-for="Duration" class="text-danger"></span>
+                </div>
+                
+                <div class="form-group mb-3">
+                    <label class="control-label font-weight-bold">Course Details</label>
+                    <textarea asp-for="Details" class="form-control" rows="3" placeholder="Enter course description"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <input type="submit" value="Add Course" class="btn btn-primary" />
+                    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

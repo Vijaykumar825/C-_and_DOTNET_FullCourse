@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\bin\Debug\net10.0\35_Abstraction.exe
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\bin\Debug\net10.0\35_Abstraction.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\bin\Debug\net10.0\35_Abstraction.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\bin\Debug\net10.0\35_Abstraction.dll
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\bin\Debug\net10.0\35_Abstraction.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.dll
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\refint\35_Abstraction.dll
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\35_Abstraction.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\35_Abstraction\obj\Debug\net10.0\ref\35_Abstraction.dll

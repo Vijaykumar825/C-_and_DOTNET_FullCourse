@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\bin\Debug\net10.0\09_Hypotines_of_Triangle.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\bin\Debug\net10.0\09_Hypotines_of_Triangle.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\bin\Debug\net10.0\09_Hypotines_of_Triangle.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\bin\Debug\net10.0\09_Hypotines_of_Triangle.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\bin\Debug\net10.0\09_Hypotines_of_Triangle.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\refint\09_Hypotines_of_Triangle.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\09_Hypotines_of_Triangle.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_Hypotines_of_Triangle\obj\Debug\net10.0\ref\09_Hypotines_of_Triangle.dll

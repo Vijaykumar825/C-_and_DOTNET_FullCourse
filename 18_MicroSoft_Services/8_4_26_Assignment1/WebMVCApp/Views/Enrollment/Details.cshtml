@@ -1,0 +1,46 @@
+@model WebMVCApp.Models.Enrollment
+
+@{
+    ViewData["Title"] = "Enrollment Specs";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-7 col-lg-6">
+        <div class="card p-5 border-0 shadow-2xl overflow-hidden">
+            <div class="mb-5">
+                <div class="float-end">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 border border-primary border-opacity-25">VERIFIED RECORD</span>
+                </div>
+                <h1 class="fw-black mb-1">Enrollment Detail</h1>
+                <p class="text-muted">Lifecycle tracking for member-cohort link</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Transaction Link</label>
+                    <div class="fw-bold font-monospace text-primary">#ENR-@Model.EnrollmentId</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Member Node</label>
+                    <div class="fw-bold">Member #@Model.StudentId</div>
+                </div>
+                <div class="col-12">
+                    <hr class="border-secondary opacity-25" />
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Active Cohort</label>
+                    <div class="text-white h5 fw-bold">Batch #@Model.BatchId</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Performance Index</label>
+                    <div class="h3 fw-black text-primary">@Model.Marks <span class="text-muted small">/ 100</span></div>
+                </div>
+            </div>
+
+            <div class="d-flex gap-3 pt-3">
+                <a asp-action="Edit" asp-route-id="@Model.EnrollmentId" class="btn btn-primary flex-grow-1 py-3">Adjust Metric</a>
+                <a asp-action="Index" class="btn btn-outline-light px-4 py-3">Back to List</a>
+            </div>
+        </div>
+    </div>
+</div>

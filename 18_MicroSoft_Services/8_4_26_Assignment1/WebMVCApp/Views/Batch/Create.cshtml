@@ -1,0 +1,34 @@
+@model WebMVCApp.Models.Batch
+
+@{
+    ViewData["Title"] = "Add Batch";
+}
+
+<h1>Add New Batch</h1>
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div class="form-group mb-3">
+                <label class="control-label">Batch Name</label>
+                <input asp-for="BatchName" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Start Date</label>
+                <input asp-for="StartDate" type="date" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Capacity</label>
+                <input asp-for="Capacity" type="number" class="form-control" />
+            </div>
+            <div class="form-group mb-3">
+                <label class="control-label">Course ID</label>
+                <input asp-for="CourseID" type="number" class="form-control" />
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+            </div>
+        </form>
+    </div>
+</div>

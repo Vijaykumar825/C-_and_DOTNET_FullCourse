@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\bin\Debug\net10.0\20_ArraysInC#.exe
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\bin\Debug\net10.0\20_ArraysInC#.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\bin\Debug\net10.0\20_ArraysInC#.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\bin\Debug\net10.0\20_ArraysInC#.dll
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\bin\Debug\net10.0\20_ArraysInC#.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.dll
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\refint\20_ArraysInC#.dll
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\20_ArraysInC#.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\20_ArraysInC#\obj\Debug\net10.0\ref\20_ArraysInC#.dll

@@ -1,0 +1,43 @@
+<Solution>
+  <Project Path="12_SwitchCase/12_SwitchCase.csproj" />
+  <Project Path="13_LogicalOperators/13_LogicalOperators.csproj" Id="744c8a40-597b-47af-9834-57b3e13240a5" />
+  <Project Path="14_WhileLoops/14_WhileLoops.csproj" Id="26b8ad2f-181c-4ac3-b2d3-b5262b136216" />
+  <Project Path="15_ForLoops/15_ForLoops.csproj" Id="e6f95729-da13-47fa-89e0-1ba1c3820fe0" />
+  <Project Path="16_NestedLoops/16_NestedLoops.csproj" Id="30d41cf2-df14-4e00-b3d2-7a7c59dc5ba6" />
+  <Project Path="17_numberGuessinggame/17_numberGuessinggame.csproj" Id="59c2a6e4-c545-41dd-a75e-c1a33b7aff6d" />
+  <Project Path="18_Rock_Paper_Sissor/18_Rock_Paper_Sissor.csproj" Id="06ade3de-0d4a-4dae-85e0-628d15d313d7" />
+  <Project Path="19_CalculatorProgram/19_CalculatorProgram.csproj" Id="c29012b6-a25d-4c9b-94e1-57a53b74bcda" />
+  <Project Path="20_ArraysInC#/20_ArraysInC#.csproj" Id="691d72f2-8d23-48e3-8196-a4aaf17c0279" />
+  <Project Path="21_methods/21_methods.csproj" Id="d943a400-22ed-4574-b321-0291e1b28d32" />
+  <Project Path="22_ReturnType/22_ReturnType.csproj" Id="90ef6625-a515-4ffa-88ae-de0a6fc4c266" />
+  <Project Path="23_MethodOverloading/23_MethodOverloading.csproj" Id="24c9eaf0-3bb2-4005-8a52-acb57779e8fc" />
+  <Project Path="24_ParametersKeyWords/24_ParametersKeyWords.csproj" Id="3578625e-90f4-40c6-9262-6593aa22db9f" />
+  <Project Path="25_ExceptionHandiling/25_ExceptionHandiling.csproj" Id="8323988e-ddc6-4853-863b-30de6967eb59" />
+  <Project Path="26_TernaryOperator/26_TernaryOperator.csproj" Id="56f1154b-dfb0-4969-be31-08d9730656d2" />
+  <Project Path="27_StringInterpolation/27_StringInterpolation.csproj" Id="c6a2c226-96d9-44b1-8fa9-a956a80936b5" />
+  <Project Path="28_MultidimentionalArrays/28_MultidimentionalArrays.csproj" Id="188d2908-175f-4e45-be23-1ede38439f6b" />
+  <Project Path="29_ClassMethods/29_ClassMethods.csproj" Id="fc67c2e1-bb42-4b1a-9466-4d27ed1bb111" />
+  <Project Path="30_Obejects/30_Obejects.csproj" Id="3655dc08-c37b-4276-b4e7-d741b008affe" />
+  <Project Path="31_Constructors/31_Constructors.csproj" Id="f4a6f6f7-e9db-4611-bdac-a9e43c63bbf1" />
+  <Project Path="32_StaticModifiers/32_StaticModifiers.csproj" Id="ea0d3796-221b-4ada-8303-784bb2171af0" />
+  <Project Path="33_Overloading_Constructors/33_Overloading_Constructors.csproj" Id="1569a667-7073-4874-80f7-0f394a336e46" />
+  <Project Path="34_Inheritance/34_Inheritance.csproj" Id="751f82a1-3ca3-45c4-85ce-7943ec2a7b88" />
+  <Project Path="35_Abstraction/35_Abstraction.csproj" Id="f5c45f54-7a27-423f-975c-880351d0ced3" />
+  <Project Path="36_ArrayOfObjects/36_ArrayOfObjects.csproj" Id="0ea6f219-c657-40f1-896b-51ae90450ed1" />
+  <Project Path="37_ObjectasArguments/37_ObjectasArguments.csproj" Id="dcd0de79-19ff-4dd6-bd22-528f403adeb0" />
+  <Project Path="38_MethodOverrides/38_MethodOverrides.csproj" Id="148584a8-87c5-4458-861b-1ed03a2978c2" />
+  <Project Path="39_ToStringMethod/39_ToStringMethod.csproj" Id="0872b1ce-1586-4d51-a011-4c36319de527" />
+  <Project Path="40_Polymorphism/40_Polymorphism.csproj" Id="9efa0cce-9036-4c2c-972e-1f9f278ef8a3" />
+  <Project Path="41_Interface/41_Interface.csproj" Id="22d3f0fe-e4e7-48c8-9c7e-ffc5ddcac172" />
+  <Project Path="42_Lists/42_Lists.csproj" Id="3402007d-8ca1-4786-a9e4-d771547366a7" />
+  <Project Path="43_ListOfObjects/43_ListOfObjects.csproj" Id="80b364fb-13ce-4d6a-a503-dc96626ec859" />
+  <Project Path="44_Getter_Setter/44_Getter_Setter.csproj" Id="b1f2b99a-345b-49d5-8159-d4210f2ff326" />
+  <Project Path="45_Autoimplementation_Of_Getters_Setters/45_Autoimplementation_Of_Getters_Setters.csproj" Id="74c34656-1645-4735-bd75-3fcc4499e26b" />
+  <Project Path="46_Enums/46_Enums.csproj" Id="7af03722-d72b-4688-946e-66a8c7821703" />
+  <Project Path="47_Generic/47_Generic.csproj" Id="03af8165-3d56-4958-8c6a-098c92f53530" />
+  <Project Path="48_MultiThreading/48_MultiThreading.csproj" Id="0cc3179e-9439-4efb-97b9-9b29862e4556" />
+  <Project Path="49_UniquElements/49_UniquElements.csproj" Id="5a9dc76f-d49f-4c27-a467-6c802d8231b6" />
+  <Project Path="50_Frequency of Elements/50_Frequency of Elements.csproj" Id="7a96629a-a136-49b3-84dc-93b58e2f4bfd" />
+  <Project Path="51_PalindromeOrNot/51_PalindromeOrNot.csproj" Id="77e81677-d007-4cc5-8c5b-31411ddee0a8" />
+  <Project Path="52_ReverseString/52_ReverseString.csproj" Id="55180909-ea66-46f7-8544-efb1cff01839" />
+</Solution>

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\bin\Debug\net10.0\36_ArrayOfObjects.exe
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\bin\Debug\net10.0\36_ArrayOfObjects.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\bin\Debug\net10.0\36_ArrayOfObjects.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\bin\Debug\net10.0\36_ArrayOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\bin\Debug\net10.0\36_ArrayOfObjects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\refint\36_ArrayOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\36_ArrayOfObjects.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\36_ArrayOfObjects\obj\Debug\net10.0\ref\36_ArrayOfObjects.dll

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\bin\Debug\net10.0\48_MultiThreading.exe
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\bin\Debug\net10.0\48_MultiThreading.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\bin\Debug\net10.0\48_MultiThreading.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\bin\Debug\net10.0\48_MultiThreading.dll
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\bin\Debug\net10.0\48_MultiThreading.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.dll
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\refint\48_MultiThreading.dll
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\48_MultiThreading.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\48_MultiThreading\obj\Debug\net10.0\ref\48_MultiThreading.dll

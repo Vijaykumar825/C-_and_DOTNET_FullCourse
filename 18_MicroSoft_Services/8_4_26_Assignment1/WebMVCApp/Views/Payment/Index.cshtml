@@ -1,0 +1,56 @@
+@model IEnumerable<WebMVCApp.Models.Payment>
+@{
+    ViewData["Title"] = "Transfers";
+}
+
+<div class="animate-fade-in">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+            <h1 class="fw-black mb-0">Financial History</h1>
+            <p class="text-muted mb-0">Review your payment transactions and current balances</p>
+        </div>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success border-0 bg-success bg-opacity-10 text-success small mb-4">@TempData["Success"]</div>
+    }
+
+    <div class="card border-0 shadow-xl overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th style="width: 15%">Transaction ID</th>
+                        <th style="width: 20%">Reference</th>
+                        <th style="width: 20%">Amount</th>
+                        <th style="width: 25%">Processed Date</th>
+                        <th style="width: 20%" class="text-end">Current Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+        @foreach (var item in Model) {
+                <tr>
+                    <td class="font-monospace text-primary fw-bold">#TX-@item.PaymentId</td>
+                    <td><span class="text-white-50 small">ENR Reference @item.EnrollmentId</span></td>
+                    <td>
+                        <div class="fw-bold text-white">@item.Amount.ToString("C")</div>
+                    </td>
+                    <td>
+                        <div class="text-muted small">@item.PaymentDate.ToString("MMM dd, yyyy HH:mm")</div>
+                    </td>
+                    <td class="text-end">
+                        <span class="badge @(item.Status == "Completed" ? "bg-success" : "bg-warning") bg-opacity-10 @(item.Status == "Completed" ? "text-success" : "text-warning") border @(item.Status == "Completed" ? "border-success" : "border-warning") border-opacity-25 px-3 py-2">
+                            @item.Status
+                        </span>
+                    </td>
+                </tr>
+        }
+                @if (!Model.Any()) {
+                    <tr><td colspan="5" class="text-center py-5 text-muted small">No financial records detected in the ledger.</td></tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

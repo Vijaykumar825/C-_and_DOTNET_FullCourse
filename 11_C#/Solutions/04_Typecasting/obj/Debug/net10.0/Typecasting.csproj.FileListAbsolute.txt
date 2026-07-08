@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\bin\Debug\net10.0\Typecasting.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\bin\Debug\net10.0\Typecasting.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\bin\Debug\net10.0\Typecasting.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\bin\Debug\net10.0\Typecasting.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\bin\Debug\net10.0\Typecasting.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\refint\Typecasting.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\Typecasting.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Typecasting\obj\Debug\net10.0\ref\Typecasting.dll

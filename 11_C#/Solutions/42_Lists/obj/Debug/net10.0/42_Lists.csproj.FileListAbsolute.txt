@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\bin\Debug\net10.0\42_Lists.exe
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\bin\Debug\net10.0\42_Lists.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\bin\Debug\net10.0\42_Lists.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\bin\Debug\net10.0\42_Lists.dll
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\bin\Debug\net10.0\42_Lists.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.dll
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\refint\42_Lists.dll
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\42_Lists.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\42_Lists\obj\Debug\net10.0\ref\42_Lists.dll

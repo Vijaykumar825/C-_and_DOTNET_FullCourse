@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55180909-EA66-46F7-8544-EFB1CFF01839}|52_ReverseString\\52_ReverseString.csproj|d:\\training_for_cognizant\\11_c#\\solutions\\52_reversestring\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55180909-EA66-46F7-8544-EFB1CFF01839}|52_ReverseString\\52_ReverseString.csproj|solutionrelative:52_reversestring\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77E81677-D007-4CC5-8C5B-31411DDEE0A8}|51_PalindromeOrNot\\51_PalindromeOrNot.csproj|d:\\training_for_cognizant\\11_c#\\solutions\\51_palindromeornot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77E81677-D007-4CC5-8C5B-31411DDEE0A8}|51_PalindromeOrNot\\51_PalindromeOrNot.csproj|solutionrelative:51_palindromeornot\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A96629A-A136-49B3-84DC-93B58E2F4BFD}|50_Frequency of Elements\\50_Frequency of Elements.csproj|d:\\training_for_cognizant\\11_c#\\solutions\\50_frequency of elements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A96629A-A136-49B3-84DC-93B58E2F4BFD}|50_Frequency of Elements\\50_Frequency of Elements.csproj|solutionrelative:50_frequency of elements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9DC76F-D49F-4C27-A467-6C802D8231B6}|49_UniquElements\\49_UniquElements.csproj|d:\\training_for_cognizant\\11_c#\\solutions\\49_uniquelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9DC76F-D49F-4C27-A467-6C802D8231B6}|49_UniquElements\\49_UniquElements.csproj|solutionrelative:49_uniquelements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC3179E-9439-4EFB-97B9-9B29862E4556}|48_MultiThreading\\48_MultiThreading.csproj|d:\\training_for_cognizant\\11_c#\\solutions\\48_multithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CC3179E-9439-4EFB-97B9-9B29862E4556}|48_MultiThreading\\48_MultiThreading.csproj|solutionrelative:48_multithreading\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\52_ReverseString\\Program.cs",
+              "RelativeDocumentMoniker": "52_ReverseString\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\52_ReverseString\\Program.cs",
+              "RelativeToolTip": "52_ReverseString\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:55:16.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\51_PalindromeOrNot\\Program.cs",
+              "RelativeDocumentMoniker": "51_PalindromeOrNot\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\51_PalindromeOrNot\\Program.cs",
+              "RelativeToolTip": "51_PalindromeOrNot\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:42:36.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\50_Frequency of Elements\\Program.cs",
+              "RelativeDocumentMoniker": "50_Frequency of Elements\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\50_Frequency of Elements\\Program.cs",
+              "RelativeToolTip": "50_Frequency of Elements\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T01:29:17.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\49_UniquElements\\Program.cs",
+              "RelativeDocumentMoniker": "49_UniquElements\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\49_UniquElements\\Program.cs",
+              "RelativeToolTip": "49_UniquElements\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T05:54:01.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\48_MultiThreading\\Program.cs",
+              "RelativeDocumentMoniker": "48_MultiThreading\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\Solutions\\48_MultiThreading\\Program.cs",
+              "RelativeToolTip": "48_MultiThreading\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwCgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T07:26:12.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

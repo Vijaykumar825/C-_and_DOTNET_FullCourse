@@ -1,0 +1,52 @@
+@{
+    ViewData["Title"] = "Intelligence Dashboard";
+}
+
+<div class="hero-section animate-fade-in">
+    <h1 class="hero-title">Experience the Future <br /> of Microservices</h1>
+    <p class="hero-subtitle">
+        A unified platform for managing members, cohorts, and curricula with real-time analytics and automated financial reconciliation.
+    </p>
+    <div class="d-flex justify-content-center gap-3">
+        <a asp-controller="Course" asp-action="Index" class="btn btn-primary px-5 py-3 shadow-lg">Explore Programs</a>
+        <a href="#" class="btn btn-outline-light px-5 py-3">View Global Reports</a>
+    </div>
+</div>
+
+<div class="row g-4 animate-fade-in mb-5" style="animation-delay: 0.2s;">
+    <div class="col-md-4">
+        <div class="card p-5 h-100 text-center border-0">
+            <div class="mb-4 d-inline-block p-3 bg-primary bg-opacity-10 rounded-circle text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-mortarboard-fill" viewBox="0 0 16 16">
+                  <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14.846 6.5a.5.5 0 0 0 .154-.154V6.5a.5.5 0 0 0-.154-.154L8.211 2.047z"/>
+                  <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .324.613l2.5 1a.5.5 0 0 0 .38-.016l2.167-.866A1.5 1.5 0 0 0 9.25 10H8.33a.5.5 0 0 0-.328.121L6.033 11.7l-1.857-.743z"/>
+                </svg>
+            </div>
+            <h3 class="fw-bold text-white">Academic Excellence</h3>
+            <p class="text-muted small">Precision-engineered curriculum management with automated student lifecycle tracking.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card p-5 h-100 text-center border-0">
+            <div class="mb-4 d-inline-block p-3 bg-primary bg-opacity-10 rounded-circle text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-shield-lock-fill" viewBox="0 0 16 16">
+                  <path fill-rule="evenodd" d="M8 0c-.69 0-1.843.265-2.928.56-1.11.303-2.259.67-3.235 1.051l-.105.041A.5.5 0 0 0 1.5 2.115v4.522c0 3.369 1.39 6.5 4.012 8.592.176.141.38.211.588.211.208 0 .412-.07.588-.211 2.622-2.092 4.012-5.223 4.012-8.592V2.115a.5.5 0 0 0-.231-.424A8.682 8.682 0 0 0 8 0zm0 1.5c1.11 0 2.08.402 2.599 1.021.518.619.83 1.458.91 2.479h-1.01V5a2.5 2.5 0 1 0-5 0v.5h-1.01c.08-1.021.392-1.86.91-2.479C5.92 1.902 6.89 1.5 8 1.5zM6.5 5.5v2h3v-2h-3z"/>
+                </svg>
+            </div>
+            <h3 class="fw-bold text-white">Fortified Identity</h3>
+            <p class="text-muted small">Military-grade JWT authentication with granular role-based permissions and secure gateways.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card p-5 h-100 text-center border-0">
+            <div class="mb-4 d-inline-block p-3 bg-primary bg-opacity-10 rounded-circle text-primary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-cpu-fill" viewBox="0 0 16 16">
+                  <path d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"/>
+                  <path d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2a2.5 2.5 0 0 0 2.5 2.5v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5z"/>
+                </svg>
+            </div>
+            <h3 class="fw-bold text-white">Quantum Scaling</h3>
+            <p class="text-muted small">High-performance microservices mesh powered by Ocelot Gateway and .NET 10 Core.</p>
+        </div>
+    </div>
+</div>

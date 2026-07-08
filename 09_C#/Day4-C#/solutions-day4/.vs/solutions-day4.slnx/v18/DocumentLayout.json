@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\debugdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\debugdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\userdefinedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\userdefinedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\propertiesdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\propertiesdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutions-day4\\day-4\\numericfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A17ADE0-D80C-4983-8BFE-F4830E586875}|Day-4\\Day-4.csproj|solutionrelative:day-4\\numericfunctions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NumericFunctions.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\NumericFunctions.cs",
+              "RelativeDocumentMoniker": "Day-4\\NumericFunctions.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\NumericFunctions.cs",
+              "RelativeToolTip": "Day-4\\NumericFunctions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:18:48.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PropertiesDemo.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\PropertiesDemo.cs",
+              "RelativeDocumentMoniker": "Day-4\\PropertiesDemo.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\PropertiesDemo.cs",
+              "RelativeToolTip": "Day-4\\PropertiesDemo.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:11:32.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserDefinedException.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\UserDefinedException.cs",
+              "RelativeDocumentMoniker": "Day-4\\UserDefinedException.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\UserDefinedException.cs",
+              "RelativeToolTip": "Day-4\\UserDefinedException.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:11:15.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExtensionMethods.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\ExtensionMethods.cs",
+              "RelativeDocumentMoniker": "Day-4\\ExtensionMethods.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\ExtensionMethods.cs",
+              "RelativeToolTip": "Day-4\\ExtensionMethods.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:10:40.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DebugDemo.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\DebugDemo.cs",
+              "RelativeDocumentMoniker": "Day-4\\DebugDemo.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\DebugDemo.cs",
+              "RelativeToolTip": "Day-4\\DebugDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:10:07.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\Program.cs",
+              "RelativeDocumentMoniker": "Day-4\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\solutions-day4\\Day-4\\Program.cs",
+              "RelativeToolTip": "Day-4\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:08:25.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

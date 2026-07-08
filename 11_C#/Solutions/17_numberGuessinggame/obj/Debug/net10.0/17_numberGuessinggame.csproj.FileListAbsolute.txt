@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\bin\Debug\net10.0\17_numberGuessinggame.exe
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\bin\Debug\net10.0\17_numberGuessinggame.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\bin\Debug\net10.0\17_numberGuessinggame.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\bin\Debug\net10.0\17_numberGuessinggame.dll
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\bin\Debug\net10.0\17_numberGuessinggame.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.dll
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\refint\17_numberGuessinggame.dll
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\17_numberGuessinggame.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\17_numberGuessinggame\obj\Debug\net10.0\ref\17_numberGuessinggame.dll

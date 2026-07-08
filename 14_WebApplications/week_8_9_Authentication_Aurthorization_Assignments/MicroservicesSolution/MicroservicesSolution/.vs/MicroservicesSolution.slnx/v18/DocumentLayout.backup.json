@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A73F768-89D4-4249-A75F-2D3E127699A3}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\PaymentService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\dbcontext\\paymentdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\PaymentService.csproj|solutionrelative:payment service\\dbcontext\\paymentdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\dbcontext\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|solutionrelative:payment service\\dbcontext\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|solutionrelative:payment service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|solutionrelative:payment service\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|solutionrelative:payment service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\PaymentService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\paymentservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\PaymentService.csproj|solutionrelative:payment service\\paymentservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\payment service\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CDBE277-E7CF-46D8-8D77-2242BA7011B9}|Payment Service\\Payment Service.csproj|solutionrelative:payment service\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\userservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\userservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\orderservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\dbcontext\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\dbcontext\\orderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\orderservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20301E39-89A4-4917-8B17-1A37A6F0EF85}|OrderService\\OrderService.csproj|solutionrelative:orderservice\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\dbcontext\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\dbcontext\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\productservice\\productservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF963660-9632-4646-B2B7-1C35E871A6BD}|ProductService\\ProductService.csproj|solutionrelative:productservice\\productservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Migrations\\20260411140143_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserService\\Migrations\\20260411140143_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|c:\\c#\\c(share\\assignments\\week8\\microservicessolution\\userservice\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3528ECF1-B261-4BA0-BDC6-F7D40690CF04}|UserService\\UserService.csproj|solutionrelative:userservice\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductService\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductService\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:19:13.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Program.cs",
+              "RelativeDocumentMoniker": "UserService\\Program.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Program.cs",
+              "RelativeToolTip": "UserService\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:53:31.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway\\ocelot.json",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\ocelot.json",
+              "RelativeToolTip": "ApiGateway\\ocelot.json",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T15:14:37.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiGateway",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\ApiGateway.csproj",
+              "RelativeDocumentMoniker": "ApiGateway\\ApiGateway.csproj",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\ApiGateway.csproj",
+              "RelativeToolTip": "ApiGateway\\ApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T15:13:40.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "ApiGateway\\Program.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ApiGateway\\Program.cs",
+              "RelativeToolTip": "ApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:15:40.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PaymentDbContextFactory.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\DbContext\\PaymentDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Payment Service\\DbContext\\PaymentDbContextFactory.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\DbContext\\PaymentDbContextFactory.cs",
+              "RelativeToolTip": "Payment Service\\DbContext\\PaymentDbContextFactory.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvw4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:10:46.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\DbContext\\PaymentDbContext.cs",
+              "RelativeDocumentMoniker": "Payment Service\\DbContext\\PaymentDbContext.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\DbContext\\PaymentDbContext.cs",
+              "RelativeToolTip": "Payment Service\\DbContext\\PaymentDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:04:34.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\appsettings.json",
+              "RelativeDocumentMoniker": "Payment Service\\appsettings.json",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\appsettings.json",
+              "RelativeToolTip": "Payment Service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T15:05:15.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "Payment Service\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "Payment Service\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:06:06.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Program.cs",
+              "RelativeDocumentMoniker": "Payment Service\\Program.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Program.cs",
+              "RelativeToolTip": "Payment Service\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:04:45.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Payment Service\\Models\\Payment.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\Models\\Payment.cs",
+              "RelativeToolTip": "Payment Service\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:03:57.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentService.csproj",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\PaymentService.csproj",
+              "RelativeDocumentMoniker": "Payment Service\\PaymentService.csproj",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\Payment Service\\PaymentService.csproj",
+              "RelativeToolTip": "Payment Service\\PaymentService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T15:03:23.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserService",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\UserService.csproj",
+              "RelativeDocumentMoniker": "UserService\\UserService.csproj",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\UserService.csproj",
+              "RelativeToolTip": "UserService\\UserService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T13:51:47.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "OrderService\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "OrderService\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:59:57.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderService\\appsettings.json",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\appsettings.json",
+              "RelativeToolTip": "OrderService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T14:59:04.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderService",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\OrderService.csproj",
+              "RelativeDocumentMoniker": "OrderService\\OrderService.csproj",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\OrderService.csproj",
+              "RelativeToolTip": "OrderService\\OrderService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T14:56:26.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Program.cs",
+              "RelativeDocumentMoniker": "OrderService\\Program.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Program.cs",
+              "RelativeToolTip": "OrderService\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvyYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:58:49.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\DbContext\\OrderDbContext.cs",
+              "RelativeDocumentMoniker": "OrderService\\DbContext\\OrderDbContext.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\DbContext\\OrderDbContext.cs",
+              "RelativeToolTip": "OrderService\\DbContext\\OrderDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:57:31.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "OrderService\\Models\\Order.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\OrderService\\Models\\Order.cs",
+              "RelativeToolTip": "OrderService\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:56:44.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Program.cs",
+              "RelativeDocumentMoniker": "ProductService\\Program.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Program.cs",
+              "RelativeToolTip": "ProductService\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvycAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:19:33.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductService\\appsettings.json",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\appsettings.json",
+              "RelativeToolTip": "ProductService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T14:20:22.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\DbContext\\ProductDbContext.cs",
+              "RelativeDocumentMoniker": "ProductService\\DbContext\\ProductDbContext.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\DbContext\\ProductDbContext.cs",
+              "RelativeToolTip": "ProductService\\DbContext\\ProductDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:25:00.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductService\\Models\\Product.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\Models\\Product.cs",
+              "RelativeToolTip": "ProductService\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:18:10.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserService\\Models\\User.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Models\\User.cs",
+              "RelativeToolTip": "UserService\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:51:37.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductService",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\ProductService.csproj",
+              "RelativeDocumentMoniker": "ProductService\\ProductService.csproj",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\ProductService\\ProductService.csproj",
+              "RelativeToolTip": "ProductService\\ProductService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-11T14:17:42.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\appsettings.json",
+              "RelativeDocumentMoniker": "UserService\\appsettings.json",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\appsettings.json",
+              "RelativeToolTip": "UserService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T13:54:02.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserService\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UserService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:52:49.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260411140143_InitialCreate.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Migrations\\20260411140143_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UserService\\Migrations\\20260411140143_InitialCreate.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\Migrations\\20260411140143_InitialCreate.cs",
+              "RelativeToolTip": "UserService\\Migrations\\20260411140143_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:01:44.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\DbContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserService\\DbContext\\AppDbContext.cs",
+              "ToolTip": "C:\\C#\\C(share\\Assignments\\week8\\MicroservicesSolution\\UserService\\DbContext\\AppDbContext.cs",
+              "RelativeToolTip": "UserService\\DbContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:52:17.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

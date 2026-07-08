@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="APIGateway/APIGateway.csproj" />
+  <Project Path="AuthService/AuthService.csproj" />
+  <Project Path="BatchService/BatchService.csproj" />
+  <Project Path="CourseService/CourseService.csproj" />
+  <Project Path="EnrollmentService/EnrollmentService.csproj" />
+  <Project Path="StudentService/StudentService.csproj" />
+  <Project Path="TrainerService/TrainerService.csproj" />
+  <Project Path="PaymentService/PaymentService.csproj" />
+  <Project Path="WebMVCApp/WebMVCApp.csproj" />
+  <Project Path="BatchService.Tests/BatchService.Tests.csproj" />
+  <Project Path="CourseService.Tests/CourseService.Tests.csproj" />
+  <Project Path="EnrollmentService.Tests/EnrollmentService.Tests.csproj" />
+  <Project Path="StudentService.Tests/StudentService.Tests.csproj" />
+  <Project Path="TrainerService.Tests/TrainerService.Tests.csproj" />
+</Solution>

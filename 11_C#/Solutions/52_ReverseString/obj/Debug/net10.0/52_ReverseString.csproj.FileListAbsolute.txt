@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\bin\Debug\net10.0\52_ReverseString.exe
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\bin\Debug\net10.0\52_ReverseString.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\bin\Debug\net10.0\52_ReverseString.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\bin\Debug\net10.0\52_ReverseString.dll
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\bin\Debug\net10.0\52_ReverseString.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.dll
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\refint\52_ReverseString.dll
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\52_ReverseString.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\52_ReverseString\obj\Debug\net10.0\ref\52_ReverseString.dll

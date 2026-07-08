@@ -1,0 +1,48 @@
+@model WebMVCApp.Models.Enrollment
+
+@{
+    ViewData["Title"] = "Enrollment Tuning";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-7 col-lg-6">
+        <div class="card p-5 border-0 shadow-2xl">
+            <div class="mb-5">
+                <h1 class="fw-black mb-1">Modify Enrollment</h1>
+                <p class="text-muted">Adjust marks or re-assign student to different batch</p>
+            </div>
+
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="EnrollmentId" />
+                
+                <div class="mb-4">
+                    <label class="form-label">Internal Reference</label>
+                    <input class="form-control" value="#ENR-@Model.EnrollmentId" readonly style="opacity: 0.7;" />
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Member ID (Student)</label>
+                    <input asp-for="StudentId" class="form-control py-3" type="number" required />
+                    <span asp-validation-for="StudentId" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Cohort ID (Batch)</label>
+                    <input asp-for="BatchId" class="form-control py-3" type="number" required />
+                    <span asp-validation-for="BatchId" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-5">
+                    <label class="form-label">Performance Metric (Marks)</label>
+                    <input asp-for="Marks" class="form-control py-3" type="number" />
+                    <span asp-validation-for="Marks" class="text-danger small"></span>
+                </div>
+
+                <div class="d-flex gap-3 pt-3">
+                    <button type="submit" class="btn btn-primary flex-grow-1 py-3">Update Record</button>
+                    <a asp-action="Index" class="btn btn-outline-light px-4 py-3">Discard</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

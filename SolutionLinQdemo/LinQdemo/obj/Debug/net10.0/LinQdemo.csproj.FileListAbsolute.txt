@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\bin\Debug\net10.0\LinQdemo.exe
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\bin\Debug\net10.0\LinQdemo.deps.json
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\bin\Debug\net10.0\LinQdemo.runtimeconfig.json
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\bin\Debug\net10.0\LinQdemo.dll
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\bin\Debug\net10.0\LinQdemo.pdb
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.AssemblyInfo.cs
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.sourcelink.json
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.dll
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\refint\LinQdemo.dll
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.pdb
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\LinQdemo.genruntimeconfig.cache
+D:\Training_For_Cognizant\SolutionLinQdemo\LinQdemo\obj\Debug\net10.0\ref\LinQdemo.dll

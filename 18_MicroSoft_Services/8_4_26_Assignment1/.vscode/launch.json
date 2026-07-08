@@ -1,0 +1,61 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AuthService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/AuthService/AuthService.csproj"
+    },
+    {
+      "name": "StudentService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/StudentService/StudentService.csproj"
+    },
+    {
+      "name": "BatchService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/BatchService/BatchService.csproj"
+    },
+    {
+      "name": "CourseService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/CourseService/CourseService.csproj"
+    },
+    {
+      "name": "EnrollmentService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/EnrollmentService/EnrollmentService.csproj"
+    },
+    {
+      "name": "TrainerService",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/TrainerService/TrainerService.csproj"
+    },
+    {
+      "name": "APIGateway",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/APIGateway/APIGateway.csproj"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run All Services",
+      "configurations": [
+        "AuthService",
+        "StudentService",
+        "BatchService",
+        "CourseService",
+        "EnrollmentService",
+        "TrainerService",
+        "APIGateway"
+      ]
+    }
+  ]
+}

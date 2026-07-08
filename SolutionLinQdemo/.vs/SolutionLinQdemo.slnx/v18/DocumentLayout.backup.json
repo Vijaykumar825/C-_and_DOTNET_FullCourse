@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4015958D-7D6C-44F9-BFEE-6302A8153394}|LinqAssignment2\\LinqAssignment2.csproj|d:\\training_for_cognizant\\solutionlinqdemo\\linqassignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4015958D-7D6C-44F9-BFEE-6302A8153394}|LinqAssignment2\\LinqAssignment2.csproj|solutionrelative:linqassignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4015958D-7D6C-44F9-BFEE-6302A8153394}|LinqAssignment2\\LinqAssignment2.csproj|d:\\training_for_cognizant\\solutionlinqdemo\\linqassignment2\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4015958D-7D6C-44F9-BFEE-6302A8153394}|LinqAssignment2\\LinqAssignment2.csproj|solutionrelative:linqassignment2\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5ECE6CD-9AA8-4041-A938-7924524F0A37}|LinQdemo\\LinQdemo.csproj|d:\\training_for_cognizant\\solutionlinqdemo\\linqdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5ECE6CD-9AA8-4041-A938-7924524F0A37}|LinQdemo\\LinQdemo.csproj|solutionrelative:linqdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinqAssignment2\\Product.cs",
+              "RelativeDocumentMoniker": "LinqAssignment2\\Product.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinqAssignment2\\Product.cs",
+              "RelativeToolTip": "LinqAssignment2\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:56:34.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinqAssignment2\\Program.cs",
+              "RelativeDocumentMoniker": "LinqAssignment2\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinqAssignment2\\Program.cs",
+              "RelativeToolTip": "LinqAssignment2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:55:57.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinQdemo\\Program.cs",
+              "RelativeDocumentMoniker": "LinQdemo\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\SolutionLinQdemo\\LinQdemo\\Program.cs",
+              "RelativeToolTip": "LinQdemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T10:01:06.842Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

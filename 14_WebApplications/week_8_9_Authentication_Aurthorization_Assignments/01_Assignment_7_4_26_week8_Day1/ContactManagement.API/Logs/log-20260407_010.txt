@@ -1,0 +1,11 @@
+2026-04-07 14:41:06.482 +05:30 [INF] User profile is available. Using 'C:\Users\Chinna\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-07 14:41:06.831 +05:30 [INF] Now listening on: https://localhost:7022
+2026-04-07 14:41:06.837 +05:30 [INF] Now listening on: http://localhost:5122
+2026-04-07 14:41:06.965 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-07 14:41:06.969 +05:30 [INF] Hosting environment: Development
+2026-04-07 14:41:06.971 +05:30 [INF] Content root path: D:\Training_For_Cognizant\14_WebApplications\7_4_26_Authentication_Aurthorization\01_Assignment_7_4_26\ContactManagement.API
+2026-04-07 14:41:20.996 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5122/ - null null
+2026-04-07 14:41:21.343 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5122/ - 307 null null 363.5891ms
+2026-04-07 14:41:21.440 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/ - null null
+2026-04-07 14:41:21.600 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/ - 404 null null 160.2757ms
+2026-04-07 14:41:21.638 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7022/, Response status code: 404

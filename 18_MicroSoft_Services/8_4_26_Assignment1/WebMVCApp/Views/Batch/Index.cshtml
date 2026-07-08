@@ -1,0 +1,98 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@model IEnumerable<WebMVCApp.Models.Batch>
+@{
+    ViewData["Title"] = "Batches";
+    var role = HttpContextAccessor.HttpContext?.Session?.GetString("UserRole");
+}
+
+<div class="animate-fade-in">
+    <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+            <h1 class="fw-black mb-0">Active Batches</h1>
+            <p class="text-muted mb-0">Manage scheduling and capacity for current programs</p>
+        </div>
+        @if (role == "Admin")
+        {
+            <a asp-action="Create" class="btn btn-primary d-flex align-items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-calendar-check-fill" viewBox="0 0 16 16">
+                  <path d="M4 .5a.5.5 0 0 0-1 0V1H2a2 2 0 0 0-2 2v1h16V3a2 2 0 0 0-2-2h-1V.5a.5.5 0 0 0-1 0V1H4V.5zM16 14V5H0v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2zm-5.146-5.146a.5.5 0 0 1 .708 0L13 10.293l1.146-1.147a.5.5 0 0 1 .708.708L13.707 11l1.147 1.146a.5.5 0 0 1-.708.708L13 11.707l-1.146 1.147a.5.5 0 0 1-.708-.708L12.293 11l-1.439-1.439a.5.5 0 0 1 0-.708z"/>
+                </svg>
+                Launch New Batch
+            </a>
+        }
+    </div>
+
+    <div class="card border-0 shadow-xl overflow-hidden">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle">
+                <thead>
+                    <tr>
+                        <th style="width: 10%">ID</th>
+                        <th style="width: 25%">Cohort Name</th>
+                        <th style="width: 15%">Launch Date</th>
+                        <th style="width: 10%">Capacity</th>
+                        <th style="width: 15%">Linked Service</th>
+                        <th style="width: 25%" class="text-end">Operation</th>
+                    </tr>
+                </thead>
+                <tbody>
+            @foreach (var item in Model) {
+                <tr>
+                    <td class="font-monospace text-primary fw-bold">#BT-@item.BatchId</td>
+                    <td><div class="fw-bold text-white">@item.BatchName</div></td>
+                    <td>
+                        <div class="text-muted small">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-calendar3 me-1" viewBox="0 0 16 16">
+                              <path d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857V3.857z"/>
+                              <path d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+                            </svg>
+                            @item.StartDate.ToString("MMM dd, yyyy")
+                        </div>
+                    </td>
+                    <td>
+                        <span class="text-white-50 small">@item.Capacity Slots</span>
+                    </td>
+                    <td><span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">PRG-00@item.CourseID</span></td>
+                    <td class="text-end">
+                        <div class="btn-group">
+                            @if (role == "Admin") {
+                                <a asp-action="Edit" asp-route-id="@item.BatchId" class="btn btn-sm btn-outline-primary" title="Edit">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+                                      <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+                                      <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5v11z"/>
+                                    </svg>
+                                </a>
+                                <a asp-action="Details" asp-route-id="@item.BatchId" class="btn btn-sm btn-outline-info" title="Details">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-info-circle" viewBox="0 0 16 16">
+                                      <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                                      <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+                                    </svg>
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.BatchId" class="btn btn-sm btn-outline-danger" title="Delete" onclick="return confirm('Archive this batch and cancel sessions?')">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3" viewBox="0 0 16 16">
+                                      <path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5ZM11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H2.506a.58.58 0 0 0-.01 0H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1h-.995a.59.59 0 0 0-.01 0H11Zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5h9.916Zm-7.487 1a.5.5 0 0 1 .528.47l.5 8.5a.5.5 0 0 1-.998.06L5 5a.5.5 0 0 1 .471-.529Zm3.374 0a.5.5 0 0 1 .471.529l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .527-.47Zm2.425.47a.5.5 0 0 1 .998.06l-.5 8.5a.5.5 0 1 1-.998-.06l.5-8.5a.5.5 0 0 1 .47-.529Z"/>
+                                    </svg>
+                                </a>
+                            } else if (role == "Trainer") {
+                                <a asp-action="Details" asp-route-id="@item.BatchId" class="btn btn-sm btn-outline-info" title="Details">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-info-circle" viewBox="0 0 16 16">
+                                      <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                                      <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
+                                    </svg>
+                                </a>
+                            } else if (role == "Student") {
+                                <a asp-controller="Enrollment" asp-action="Create" asp-route-batchId="@item.BatchId" class="btn btn-primary btn-sm px-4">Join</a>
+                            }
+                        </div>
+                    </td>
+                </tr>
+            }
+                @if (!Model.Any()) {
+                    <tr><td colspan="6" class="text-center py-5 text-muted small">Systems clear. No active batches found.</td></tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

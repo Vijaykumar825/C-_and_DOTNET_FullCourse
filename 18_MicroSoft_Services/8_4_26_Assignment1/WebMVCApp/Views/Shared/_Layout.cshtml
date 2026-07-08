@@ -1,0 +1,67 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    var role = HttpContextAccessor.HttpContext?.Session?.GetString("UserRole");
+    var username = HttpContextAccessor.HttpContext?.Session?.GetString("Username");
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MODERN PORTAL</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">MODERN.SERVICE</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Home" ? "active" : "")" asp-controller="Home" asp-action="Index">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Course" ? "active" : "")" asp-controller="Course" asp-action="Index">Programs</a></li>
+                        
+                        @if (role == "Admin" || role == "Trainer") {
+                            <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Student" ? "active" : "")" asp-controller="Student" asp-action="Index">Members</a></li>
+                        }
+                        
+                        @if (role == "Admin") {
+                            <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Batch" ? "active" : "")" asp-controller="Batch" asp-action="Index">Batches</a></li>
+                        }
+                        
+                        @if (!string.IsNullOrEmpty(role)) {
+                            <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Enrollment" ? "active" : "")" asp-controller="Enrollment" asp-action="Index">Enrollments</a></li>
+                            <li class="nav-item"><a class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Payment" ? "active" : "")" asp-controller="Payment" asp-action="Index">Payments</a></li>
+                        }
+                    </ul>
+                    <ul class="navbar-nav gap-2 align-items-center">
+                        @if (string.IsNullOrEmpty(role)) {
+                            <li class="nav-item"><a class="btn btn-primary" asp-controller="Account" asp-action="Login">Sign In</a></li>
+                        } else {
+                            <li class="nav-item me-2">
+                                <span class="badge bg-primary rounded-pill py-2 px-3">@role</span>
+                            </li>
+                            <li class="nav-item me-3 text-white-50 small font-monospace">@username</li>
+                            <li class="nav-item"><a class="btn btn-outline-danger btn-sm px-3" asp-controller="Account" asp-action="Logout">Sign Out</a></li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container mt-4">
+        <main role="main" class="pb-5">
+            @RenderBody()
+        </main>
+    </div>
+    
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

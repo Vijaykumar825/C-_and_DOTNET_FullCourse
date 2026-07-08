@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\bin\Debug\net10.0\10_StringMethods.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\bin\Debug\net10.0\10_StringMethods.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\bin\Debug\net10.0\10_StringMethods.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\bin\Debug\net10.0\10_StringMethods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\bin\Debug\net10.0\10_StringMethods.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\refint\10_StringMethods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\10_StringMethods.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\10_StringMethods\obj\Debug\net10.0\ref\10_StringMethods.dll

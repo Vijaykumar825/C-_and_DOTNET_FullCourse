@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutionemployee\\employeeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutionemployee\\employeeapp\\payrollemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\payrollemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutionemployee\\employeeapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|d:\\training_for_cognizant\\09_c#\\day4-c#\\solutionemployee\\employeeapp\\contractemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93EAE3A8-6087-49DA-9E51-1553B34BECF1}|EmployeeApp\\EmployeeApp.csproj|solutionrelative:employeeapp\\contractemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PayrollEmployee.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\PayrollEmployee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\PayrollEmployee.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\PayrollEmployee.cs",
+              "RelativeToolTip": "EmployeeApp\\PayrollEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:45:58.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\Employee.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\Employee.cs",
+              "RelativeToolTip": "EmployeeApp\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:45:55.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContractEmployee.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\ContractEmployee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\ContractEmployee.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\ContractEmployee.cs",
+              "RelativeToolTip": "EmployeeApp\\ContractEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:45:51.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeApp\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day4-C#\\SolutionEmployee\\EmployeeApp\\Program.cs",
+              "RelativeToolTip": "EmployeeApp\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:43:35.976Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

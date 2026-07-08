@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\bin\Debug\net10.0\38_MethodOverrides.exe
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\bin\Debug\net10.0\38_MethodOverrides.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\bin\Debug\net10.0\38_MethodOverrides.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\bin\Debug\net10.0\38_MethodOverrides.dll
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\bin\Debug\net10.0\38_MethodOverrides.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.dll
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\refint\38_MethodOverrides.dll
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\38_MethodOverrides.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\38_MethodOverrides\obj\Debug\net10.0\ref\38_MethodOverrides.dll

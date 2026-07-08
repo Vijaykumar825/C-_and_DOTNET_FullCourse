@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\bin\Debug\net10.0\43_ListOfObjects.exe
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\bin\Debug\net10.0\43_ListOfObjects.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\bin\Debug\net10.0\43_ListOfObjects.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\bin\Debug\net10.0\43_ListOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\bin\Debug\net10.0\43_ListOfObjects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\refint\43_ListOfObjects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\43_ListOfObjects.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\43_ListOfObjects\obj\Debug\net10.0\ref\43_ListOfObjects.dll

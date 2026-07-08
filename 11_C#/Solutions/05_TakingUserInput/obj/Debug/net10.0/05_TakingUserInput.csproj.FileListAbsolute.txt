@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\bin\Debug\net10.0\05_TakingUserInput.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\bin\Debug\net10.0\05_TakingUserInput.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\bin\Debug\net10.0\05_TakingUserInput.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\bin\Debug\net10.0\05_TakingUserInput.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\bin\Debug\net10.0\05_TakingUserInput.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\refint\05_TakingUserInput.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\05_TakingUserInput.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\05_TakingUserInput\obj\Debug\net10.0\ref\05_TakingUserInput.dll

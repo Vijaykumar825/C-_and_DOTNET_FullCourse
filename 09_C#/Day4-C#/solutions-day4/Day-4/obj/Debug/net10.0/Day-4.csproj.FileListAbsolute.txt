@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.sourcelink.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\bin\Debug\net10.0\Day-4.exe
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\bin\Debug\net10.0\Day-4.deps.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\bin\Debug\net10.0\Day-4.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\bin\Debug\net10.0\Day-4.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\bin\Debug\net10.0\Day-4.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\refint\Day-4.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\Day-4.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutions-day4\Day-4\obj\Debug\net10.0\ref\Day-4.dll

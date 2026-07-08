@@ -1,0 +1,43 @@
+@model WebMVCApp.Models.Student
+
+@{
+    ViewData["Title"] = "Identity Registry";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-7 col-lg-6">
+        <div class="card p-5 border-0 shadow-2xl">
+            <div class="mb-5">
+                <h1 class="fw-black mb-1">Update Member</h1>
+                <p class="text-muted">Modify registered identity and cohort assignment</p>
+            </div>
+
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="StudentId" />
+                
+                <div class="mb-4">
+                    <label class="form-label">Full Name</label>
+                    <input asp-for="Name" class="form-control py-3" required />
+                    <span asp-validation-for="Name" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Contact Address</label>
+                    <input asp-for="Address" class="form-control py-3" required />
+                    <span asp-validation-for="Address" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-5">
+                    <label class="form-label">Assigned Cohort (Batch ID)</label>
+                    <input asp-for="BatchId" class="form-control py-3" type="number" required />
+                    <span asp-validation-for="BatchId" class="text-danger small"></span>
+                </div>
+
+                <div class="d-flex gap-3 pt-3">
+                    <button type="submit" class="btn btn-primary flex-grow-1 py-3">Commit Identity</button>
+                    <a asp-action="Index" class="btn btn-outline-light px-4 py-3">Cancel</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

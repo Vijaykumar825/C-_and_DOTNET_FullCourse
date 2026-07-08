@@ -1,0 +1,49 @@
+@model WebMVCApp.Models.Login
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="row w-100 justify-content-center animate-fade-in" style="margin-top: 5vh;">
+    <div class="col-md-5 col-lg-4">
+        <div class="card p-5 shadow-2xl border-0">
+            <div class="text-center mb-5">
+                <div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex p-3 mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-person-lock text-primary" viewBox="0 0 16 16">
+                      <path d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM8 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm2 5V9.664c.22-.047.44-.092.678-.13.366-.066.703.111.853.402l.606 1.18c.08.156.115.334.115.513v.9a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-.9c0-.179.035-.357.115-.513l.606-1.18c.15-.291.487-.468.853-.402.238.038.458.083.678.13V12h1Z"/>
+                      <path d="M8 11c-2.33 0-4.518-.852-6.09-2.25l-.56.459A7.981 7.981 0 0 0 8 12c1.761 0 3.33-.527 4.65-1.411l-.56-.459C10.518 11.148 8.33 11 8 11Z"/>
+                    </svg>
+                </div>
+                <h2 class="fw-black">Sign In</h2>
+                <p class="text-muted small">Welcome back to the microservices ecosystem</p>
+            </div>
+
+            @if (TempData["Success"] != null)
+            {
+                <div class="alert alert-success border-0 bg-success bg-opacity-10 text-success small mb-4">@TempData["Success"]</div>
+            }
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger border-0 bg-danger bg-opacity-10 text-danger small mb-4">@ViewBag.Error</div>
+            }
+
+            <form asp-action="Login">
+                <div class="mb-4">
+                    <label class="form-label">Username</label>
+                    <input asp-for="Username" class="form-control" placeholder="Enter username" required />
+                </div>
+                <div class="mb-4">
+                    <label class="form-label">Password</label>
+                    <input asp-for="Password" type="password" class="form-control" placeholder="••••••••" required />
+                </div>
+                <div class="d-grid mt-5">
+                    <button type="submit" class="btn btn-primary py-3 fw-bold">Authenticate</button>
+                </div>
+            </form>
+
+            <div class="mt-5 text-center">
+                <p class="text-muted small">Don't have an account? <a asp-action="Register" class="text-primary text-decoration-none fw-bold">Sign up now</a></p>
+            </div>
+        </div>
+    </div>
+</div>

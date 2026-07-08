@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\bin\Debug\net10.0\Assignment2Linq.exe
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\bin\Debug\net10.0\Assignment2Linq.deps.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\bin\Debug\net10.0\Assignment2Linq.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\bin\Debug\net10.0\Assignment2Linq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\bin\Debug\net10.0\Assignment2Linq.pdb
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.sourcelink.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\refint\Assignment2Linq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.pdb
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\Assignment2Linq.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Assignment2Linq\obj\Debug\net10.0\ref\Assignment2Linq.dll

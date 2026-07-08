@@ -1,0 +1,156 @@
+@model EmployeeManagementSystem.Models.EmployeeDashboardViewModel
+
+@{
+    ViewData["Title"] = "Employee Management & Dashboard";
+}
+
+<div class="row mb-4">
+    <div class="col-md-12">
+        <h2 class="display-4 text-center">🏢 Employee Management & LINQ Dashboard</h2>
+    </div>
+</div>
+
+<!-- LINQ Dashboard Stats -->
+<div class="row text-center mb-4">
+    <div class="col-md-4 mb-3">
+        <div class="card bg-primary text-white h-100 shadow">
+            <div class="card-body">
+                <h5 class="card-title">Total Employees</h5>
+                <h2 class="display-5">@Model.TotalEmployees</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card bg-success text-white h-100 shadow">
+            <div class="card-body">
+                <h5 class="card-title">Average Salary</h5>
+                <h2 class="display-5">@Model.AverageSalary.ToString("C")</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card bg-info text-white h-100 shadow">
+            <div class="card-body">
+                <h5 class="card-title">Highest Paid Employee</h5>
+                <h2 class="display-6 mt-3">@Model.HighestPaidEmployeeName</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-dark text-white">
+                <h5 class="mb-0">👥 Dept Employee Count</h5>
+            </div>
+            <ul class="list-group list-group-flush">
+                @foreach (var dept in Model.EmployeeCountByDepartment)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        @dept.Key
+                        <span class="badge bg-dark rounded-pill">@dept.Value</span>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-dark text-white">
+                <h5 class="mb-0">💰 Dept Average Salary</h5>
+            </div>
+            <ul class="list-group list-group-flush">
+                @foreach (var dept in Model.AverageSalaryByDepartment)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        @dept.Key
+                        <span class="fw-bold text-success">@dept.Value.ToString("C")</span>
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+</div>
+
+<hr />
+
+<!-- Filters & Actions -->
+<div class="row align-items-center mb-4 bg-light p-3 rounded shadow-sm">
+    <div class="col-md-10">
+        <form asp-action="Index" method="get" class="row g-3">
+            <div class="col-md-3">
+                <input type="text" name="searchName" class="form-control" placeholder="Search by Name..." value="@Model.SearchName" />
+            </div>
+            <div class="col-md-2">
+                <input type="text" name="filterDepartment" class="form-control" placeholder="Dept (e.g. IT)" value="@Model.FilterDepartment" />
+            </div>
+            <div class="col-md-4 d-flex align-items-center">
+                <input type="date" name="startDate" class="form-control me-2" value="@(Model.StartDate?.ToString("yyyy-MM-dd"))" title="Start Date" />
+                <span>-</span>
+                <input type="date" name="endDate" class="form-control ms-2" value="@(Model.EndDate?.ToString("yyyy-MM-dd"))" title="End Date" />
+            </div>
+            <div class="col-md-2">
+                <select name="sortOrder" class="form-select">
+                    @if (Model.SortOrder == "salary_desc") { <option value="salary_asc">Low to High</option><option value="salary_desc" selected="selected">High to Low</option> }
+                    else { <option value="salary_asc" selected="selected">Low to High</option><option value="salary_desc">High to Low</option> }
+                </select>
+            </div>
+            <div class="col-md-1">
+                <button type="submit" class="btn btn-outline-primary w-100">Filter</button>
+            </div>
+        </form>
+    </div>
+    <div class="col-md-2 text-end">
+        <a asp-action="Create" class="btn btn-success">➕ Add New</a>
+    </div>
+</div>
+
+<!-- Employees Table -->
+<div class="table-responsive shadow-sm rounded">
+    <table class="table table-hover table-striped mb-0 text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>Hire Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if(!Model.Employees.Any())
+            {
+                <tr>
+                    <td colspan="7" class="text-muted py-4">No employees found. Add new employees or change the filter criteria.</td>
+                </tr>
+            }
+            @foreach (var item in Model.Employees)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td class="fw-bold">@item.Name</td>
+                    <td><span class="badge bg-secondary">@item.Department</span></td>
+                    <td class="text-success fw-bold">@item.Salary.ToString("C")</td>
+                    <td>@item.HireDate.ToShortDateString()</td>
+                    <td>
+                        @if(item.JobStatus?.ToLower() == "active")
+                        {
+                            <span class="badge bg-success">@item.JobStatus</span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-warning text-dark">@item.JobStatus</span>
+                        }
+                    </td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary">✏️ Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger">🗑️ Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

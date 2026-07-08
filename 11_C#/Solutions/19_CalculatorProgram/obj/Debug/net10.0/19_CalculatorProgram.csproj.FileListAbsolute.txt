@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\bin\Debug\net10.0\19_CalculatorProgram.exe
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\bin\Debug\net10.0\19_CalculatorProgram.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\bin\Debug\net10.0\19_CalculatorProgram.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\bin\Debug\net10.0\19_CalculatorProgram.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\bin\Debug\net10.0\19_CalculatorProgram.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\refint\19_CalculatorProgram.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\19_CalculatorProgram.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\19_CalculatorProgram\obj\Debug\net10.0\ref\19_CalculatorProgram.dll

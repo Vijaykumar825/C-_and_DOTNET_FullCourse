@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\bin\Debug\net10.0\dllassignment.exe
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\bin\Debug\net10.0\dllassignment.deps.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\bin\Debug\net10.0\dllassignment.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\bin\Debug\net10.0\dllassignment.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\bin\Debug\net10.0\dllassignment.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.sourcelink.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\refint\dllassignment.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\dllassignment.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\dllassignment\obj\Debug\net10.0\ref\dllassignment.dll

@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-3 fw-bold text-primary">Secure Authentication System</h1>
+    <p class="lead mb-5">Built with ASP.NET Core MVC, Web API, and JWT.</p>
+
+    <div class="row mt-5 justify-content-center">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="card-title text-success">JWT Integration</h5>
+                    <p class="card-text">Secure token-based authentication with role-based authorization.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="card-title text-info">EF Core & SQL Server</h5>
+                    <p class="card-text">Persistent data storage using Entity Framework Core on Server <strong>VIJAY</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (!User.Identity!.IsAuthenticated)
+    {
+        <div class="mt-5">
+            <a asp-controller="Account" asp-action="Login" class="btn btn-primary btn-lg px-5 me-2">Get Started</a>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-outline-secondary btn-lg px-5">Register</a>
+        </div>
+    }
+    else
+    {
+        <div class="mt-5">
+            <a asp-controller="Dashboard" asp-action="Index" class="btn btn-success btn-lg px-5">Go to Dashboard</a>
+        </div>
+    }
+</div>

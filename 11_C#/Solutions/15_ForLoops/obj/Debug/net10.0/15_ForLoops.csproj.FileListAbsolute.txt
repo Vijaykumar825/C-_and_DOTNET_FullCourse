@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\bin\Debug\net10.0\15_ForLoops.exe
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\bin\Debug\net10.0\15_ForLoops.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\bin\Debug\net10.0\15_ForLoops.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\bin\Debug\net10.0\15_ForLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\bin\Debug\net10.0\15_ForLoops.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\refint\15_ForLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\15_ForLoops.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\15_ForLoops\obj\Debug\net10.0\ref\15_ForLoops.dll

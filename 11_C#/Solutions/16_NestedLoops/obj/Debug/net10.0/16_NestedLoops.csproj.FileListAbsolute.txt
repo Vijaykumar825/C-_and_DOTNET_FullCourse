@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\bin\Debug\net10.0\16_NestedLoops.exe
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\bin\Debug\net10.0\16_NestedLoops.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\bin\Debug\net10.0\16_NestedLoops.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\bin\Debug\net10.0\16_NestedLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\bin\Debug\net10.0\16_NestedLoops.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\refint\16_NestedLoops.dll
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\16_NestedLoops.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\16_NestedLoops\obj\Debug\net10.0\ref\16_NestedLoops.dll

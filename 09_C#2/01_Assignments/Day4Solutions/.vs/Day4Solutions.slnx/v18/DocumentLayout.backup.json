@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment3\\bankaccountwithproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\bankaccountwithproperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment3\\employeehierarchy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\employeehierarchy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment3\\vehiclerentalsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\vehiclerentalsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment3\\shoppingcartsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\shoppingcartsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{936D7EA9-3AC2-4362-ABCC-0DB275A3F494}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment1\\studentgradeevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\studentgradeevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment2\\bankaccountapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\bankaccountapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E632772-99D9-4C45-BAE5-07FFB32FB1D2}|Assignment2\\Assignment2.csproj|solutionrelative:assignment2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment1\\simplecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\simplecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment1\\numberanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\numberanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day4solutions\\assignment1\\employeebonuscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E892B3DB-D8B7-44D1-93F5-2A7CA5CC9DB4}|Assignment1\\Assignment1.csproj|solutionrelative:assignment1\\employeebonuscalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VehicleRentalSystem.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\VehicleRentalSystem.cs",
+              "RelativeDocumentMoniker": "Assignment3\\VehicleRentalSystem.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\VehicleRentalSystem.cs",
+              "RelativeToolTip": "Assignment3\\VehicleRentalSystem.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA9wB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:36.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShoppingCartSystem.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\ShoppingCartSystem.cs",
+              "RelativeDocumentMoniker": "Assignment3\\ShoppingCartSystem.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\ShoppingCartSystem.cs",
+              "RelativeToolTip": "Assignment3\\ShoppingCartSystem.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:31.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeHierarchy.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\EmployeeHierarchy.cs",
+              "RelativeDocumentMoniker": "Assignment3\\EmployeeHierarchy.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\EmployeeHierarchy.cs",
+              "RelativeToolTip": "Assignment3\\EmployeeHierarchy.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:23.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankAccountWithProperties.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\BankAccountWithProperties.cs",
+              "RelativeDocumentMoniker": "Assignment3\\BankAccountWithProperties.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\BankAccountWithProperties.cs",
+              "RelativeToolTip": "Assignment3\\BankAccountWithProperties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:16.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment3\\Program.cs",
+              "RelativeToolTip": "Assignment3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:21:04.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BankAccountApp.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\BankAccountApp.cs",
+              "RelativeDocumentMoniker": "Assignment2\\BankAccountApp.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\BankAccountApp.cs",
+              "RelativeToolTip": "Assignment2\\BankAccountApp.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:16:44.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Assignment2\\BankAccount.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\BankAccount.cs",
+              "RelativeToolTip": "Assignment2\\BankAccount.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:11:56.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment2\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment2\\Program.cs",
+              "RelativeToolTip": "Assignment2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:11:47.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentGradeEvaluator.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\StudentGradeEvaluator.cs",
+              "RelativeDocumentMoniker": "Assignment1\\StudentGradeEvaluator.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\StudentGradeEvaluator.cs",
+              "RelativeToolTip": "Assignment1\\StudentGradeEvaluator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA3wBUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:02:44.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SimpleCalculator.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\SimpleCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment1\\SimpleCalculator.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\SimpleCalculator.cs",
+              "RelativeToolTip": "Assignment1\\SimpleCalculator.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:02:36.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeBonusCalculator.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\EmployeeBonusCalculator.cs",
+              "RelativeDocumentMoniker": "Assignment1\\EmployeeBonusCalculator.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\EmployeeBonusCalculator.cs",
+              "RelativeToolTip": "Assignment1\\EmployeeBonusCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:02:08.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NumberAnalysis.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\NumberAnalysis.cs",
+              "RelativeDocumentMoniker": "Assignment1\\NumberAnalysis.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\NumberAnalysis.cs",
+              "RelativeToolTip": "Assignment1\\NumberAnalysis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T10:02:02.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment1\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day4Solutions\\Assignment1\\Program.cs",
+              "RelativeToolTip": "Assignment1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:48:32.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

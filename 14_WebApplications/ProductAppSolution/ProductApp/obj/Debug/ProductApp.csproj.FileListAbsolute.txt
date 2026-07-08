@@ -1,0 +1,2 @@
+D:\Training_For_Cognizant\14_WebApplications\ProductAppSolution\ProductApp\obj\Debug\ProductApp.csproj.AssemblyReference.cache
+D:\Training_For_Cognizant\14_WebApplications\ProductAppSolution\ProductApp\obj\Debug\ProductApp.csproj.CoreCompileInputs.cache

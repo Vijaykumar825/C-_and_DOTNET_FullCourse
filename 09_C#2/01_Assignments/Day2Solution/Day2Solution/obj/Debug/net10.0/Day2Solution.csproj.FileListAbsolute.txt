@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\bin\Debug\net10.0\Day2Solution.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\bin\Debug\net10.0\Day2Solution.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\bin\Debug\net10.0\Day2Solution.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\bin\Debug\net10.0\Day2Solution.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\bin\Debug\net10.0\Day2Solution.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\refint\Day2Solution.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\Day2Solution.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day2Solution\Day2Solution\obj\Debug\net10.0\ref\Day2Solution.dll

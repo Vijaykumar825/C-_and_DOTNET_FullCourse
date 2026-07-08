@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\bin\Debug\net10.0\40_Polymorphism.exe
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\bin\Debug\net10.0\40_Polymorphism.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\bin\Debug\net10.0\40_Polymorphism.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\bin\Debug\net10.0\40_Polymorphism.dll
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\bin\Debug\net10.0\40_Polymorphism.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.dll
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\refint\40_Polymorphism.dll
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\40_Polymorphism.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\40_Polymorphism\obj\Debug\net10.0\ref\40_Polymorphism.dll

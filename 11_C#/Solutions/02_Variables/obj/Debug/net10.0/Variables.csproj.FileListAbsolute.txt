@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\bin\Debug\net10.0\Variables.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\bin\Debug\net10.0\Variables.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\bin\Debug\net10.0\Variables.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\bin\Debug\net10.0\Variables.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\bin\Debug\net10.0\Variables.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\refint\Variables.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\Variables.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\Variables\obj\Debug\net10.0\ref\Variables.dll

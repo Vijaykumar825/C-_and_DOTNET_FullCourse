@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionAssignment2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20CA99-C4D1-494A-8480-47FB8CEACD12}|day5Assignment2\\day5Assignment2.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionassignment2\\day5assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20CA99-C4D1-494A-8480-47FB8CEACD12}|day5Assignment2\\day5Assignment2.csproj|solutionrelative:day5assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE20CA99-C4D1-494A-8480-47FB8CEACD12}|day5Assignment2\\day5Assignment2.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionassignment2\\day5assignment2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE20CA99-C4D1-494A-8480-47FB8CEACD12}|day5Assignment2\\day5Assignment2.csproj|solutionrelative:day5assignment2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionAssignment2\\day5Assignment2\\BankAccount.cs",
+              "RelativeDocumentMoniker": "day5Assignment2\\BankAccount.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionAssignment2\\day5Assignment2\\BankAccount.cs",
+              "RelativeToolTip": "day5Assignment2\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:24:17.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionAssignment2\\day5Assignment2\\Program.cs",
+              "RelativeDocumentMoniker": "day5Assignment2\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionAssignment2\\day5Assignment2\\Program.cs",
+              "RelativeToolTip": "day5Assignment2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:22:11.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

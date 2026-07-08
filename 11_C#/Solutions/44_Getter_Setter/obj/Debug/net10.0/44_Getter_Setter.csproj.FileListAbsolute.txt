@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\bin\Debug\net10.0\44_Getter_Setter.exe
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\bin\Debug\net10.0\44_Getter_Setter.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\bin\Debug\net10.0\44_Getter_Setter.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\bin\Debug\net10.0\44_Getter_Setter.dll
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\bin\Debug\net10.0\44_Getter_Setter.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.dll
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\refint\44_Getter_Setter.dll
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\44_Getter_Setter.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\44_Getter_Setter\obj\Debug\net10.0\ref\44_Getter_Setter.dll

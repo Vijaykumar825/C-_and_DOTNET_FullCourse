@@ -1,0 +1,5 @@
+D:\Training_For_Cognizant\11_C#\Solutions\43_List)fObjects\obj\Debug\net10.0\43_ListofObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\43_List)fObjects\obj\Debug\net10.0\43_ListofObjects.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\43_List)fObjects\obj\Debug\net10.0\43_ListofObjects.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\43_List)fObjects\obj\Debug\net10.0\43_ListofObjects.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\43_List)fObjects\obj\Debug\net10.0\43_ListofObjects.sourcelink.json

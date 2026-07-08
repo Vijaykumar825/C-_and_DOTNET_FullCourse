@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionday5\\day5assignment\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|solutionrelative:day5assignment\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionday5\\day5assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|solutionrelative:day5assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionday5\\day5assignment\\program4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|solutionrelative:day5assignment\\program4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionday5\\day5assignment\\program3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|solutionrelative:day5assignment\\program3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|d:\\training_for_cognizant\\09_c#\\day5-c#\\solutionday5\\day5assignment\\program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC1E8941-58A2-4612-A985-B63E3F59A17E}|day5Assignment\\day5Assignment.csproj|solutionrelative:day5assignment\\program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program4.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program4.cs",
+              "RelativeDocumentMoniker": "day5Assignment\\Program4.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program4.cs",
+              "RelativeToolTip": "day5Assignment\\Program4.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:16:27.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program2.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program2.cs",
+              "RelativeDocumentMoniker": "day5Assignment\\Program2.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program2.cs",
+              "RelativeToolTip": "day5Assignment\\Program2.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:15:56.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program1.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program1.cs",
+              "RelativeDocumentMoniker": "day5Assignment\\Program1.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program1.cs",
+              "RelativeToolTip": "day5Assignment\\Program1.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:15:46.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "day5Assignment\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program.cs",
+              "RelativeToolTip": "day5Assignment\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:10:57.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program3.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program3.cs",
+              "RelativeDocumentMoniker": "day5Assignment\\Program3.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#\\Day5-c#\\SolutionDay5\\day5Assignment\\Program3.cs",
+              "RelativeToolTip": "day5Assignment\\Program3.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:10:36.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

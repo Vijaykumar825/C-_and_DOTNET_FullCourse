@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\bin\Debug\net10.0\18_Rock_Paper_Sissor.exe
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\bin\Debug\net10.0\18_Rock_Paper_Sissor.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\bin\Debug\net10.0\18_Rock_Paper_Sissor.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\bin\Debug\net10.0\18_Rock_Paper_Sissor.dll
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\bin\Debug\net10.0\18_Rock_Paper_Sissor.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.dll
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\refint\18_Rock_Paper_Sissor.dll
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\18_Rock_Paper_Sissor.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\18_Rock_Paper_Sissor\obj\Debug\net10.0\ref\18_Rock_Paper_Sissor.dll

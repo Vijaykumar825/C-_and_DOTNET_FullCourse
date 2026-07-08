@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+<div class="card p-4 border-danger">
+    <h1 class="display-4 text-danger">Admin Control Panel</h1>
+    <p class="lead">Welcome, Admin <strong>@User.Identity!.Name</strong>!</p>
+    <hr />
+    <h3>Admin Exclusive API Data:</h3>
+    <div class="alert alert-warning">
+        @ViewBag.AdminData
+    </div>
+    <p>This page is restricted to users with the <strong>Admin</strong> role. The API endpoint called to get the message above also enforces role-based authorization using your JWT.</p>
+</div>

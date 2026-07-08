@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\electronics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\electronics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\bike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\clothing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\developer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|d:\\training_for_cognizant\\09_c#2\\01_assignments\\assignmentsolutions\\assignment3\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{056B368F-6CF7-4BAD-B750-09953F1A706B}|Assignment3\\Assignment3.csproj|solutionrelative:assignment3\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\BankAccount.cs",
+              "RelativeDocumentMoniker": "Assignment3\\BankAccount.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\BankAccount.cs",
+              "RelativeToolTip": "Assignment3\\BankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:22:10.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Employee.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Employee.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Employee.cs",
+              "RelativeToolTip": "Assignment3\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:22:00.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Manager.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Manager.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Manager.cs",
+              "RelativeToolTip": "Assignment3\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:21:42.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Developer.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Developer.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Developer.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Developer.cs",
+              "RelativeToolTip": "Assignment3\\Developer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:21:15.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Product.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Product.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Product.cs",
+              "RelativeToolTip": "Assignment3\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:21:03.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Electronics.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Electronics.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Electronics.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Electronics.cs",
+              "RelativeToolTip": "Assignment3\\Electronics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:20:38.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Clothing.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Clothing.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Clothing.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Clothing.cs",
+              "RelativeToolTip": "Assignment3\\Clothing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:20:29.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Vehicle.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Vehicle.cs",
+              "RelativeToolTip": "Assignment3\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:20:24.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Car.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Car.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Car.cs",
+              "RelativeToolTip": "Assignment3\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:20:18.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bike.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Bike.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Bike.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Bike.cs",
+              "RelativeToolTip": "Assignment3\\Bike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:20:07.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment3\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\09_C#2\\01_Assignments\\AssignmentSolutions\\Assignment3\\Program.cs",
+              "RelativeToolTip": "Assignment3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:19:42.002Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

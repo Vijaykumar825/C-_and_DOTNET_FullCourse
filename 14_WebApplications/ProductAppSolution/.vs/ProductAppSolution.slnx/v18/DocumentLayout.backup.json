@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ProductApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8858D2C7-4754-496C-B6FD-8F5C73D4CEE1}|ProductApp\\ProductApp.csproj|d:\\training_for_cognizant\\14_webapplications\\productappsolution\\productapp\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductApp\\appsettings.json",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\appsettings.json",
+              "RelativeToolTip": "ProductApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T11:50:33.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductApp",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\ProductApp.csproj",
+              "RelativeDocumentMoniker": "ProductApp\\ProductApp.csproj",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\ProductApp.csproj",
+              "RelativeToolTip": "ProductApp\\ProductApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-24T11:37:12.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\App.config",
+              "RelativeDocumentMoniker": "ProductApp\\App.config",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\App.config",
+              "RelativeToolTip": "ProductApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-24T11:30:10.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDAL.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\DAL\\ProductDAL.cs",
+              "RelativeDocumentMoniker": "ProductApp\\DAL\\ProductDAL.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\DAL\\ProductDAL.cs",
+              "RelativeToolTip": "ProductApp\\DAL\\ProductDAL.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T11:29:12.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Models\\Product.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\Models\\Product.cs",
+              "RelativeToolTip": "ProductApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T11:28:50.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\Program.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\14_WebApplications\\ProductAppSolution\\ProductApp\\Program.cs",
+              "RelativeToolTip": "ProductApp\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwEcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T11:27:11.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

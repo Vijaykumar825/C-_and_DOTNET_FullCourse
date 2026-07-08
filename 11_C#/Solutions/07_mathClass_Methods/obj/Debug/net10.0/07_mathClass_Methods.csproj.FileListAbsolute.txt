@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\bin\Debug\net10.0\07_mathClass_Methods.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\bin\Debug\net10.0\07_mathClass_Methods.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\bin\Debug\net10.0\07_mathClass_Methods.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\bin\Debug\net10.0\07_mathClass_Methods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\bin\Debug\net10.0\07_mathClass_Methods.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\refint\07_mathClass_Methods.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\07_mathClass_Methods.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\07_mathClass_Methods\obj\Debug\net10.0\ref\07_mathClass_Methods.dll

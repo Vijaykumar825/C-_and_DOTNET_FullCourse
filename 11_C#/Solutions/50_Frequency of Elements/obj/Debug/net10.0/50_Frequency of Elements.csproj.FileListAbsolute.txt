@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\bin\Debug\net10.0\50_Frequency of Elements.exe
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\bin\Debug\net10.0\50_Frequency of Elements.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\bin\Debug\net10.0\50_Frequency of Elements.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\bin\Debug\net10.0\50_Frequency of Elements.dll
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\bin\Debug\net10.0\50_Frequency of Elements.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.dll
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\refint\50_Frequency of Elements.dll
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\50_Frequency of Elements.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\50_Frequency of Elements\obj\Debug\net10.0\ref\50_Frequency of Elements.dll

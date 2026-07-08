@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\bin\Debug\net10.0\AssignmentOpps2.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\bin\Debug\net10.0\AssignmentOpps2.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\bin\Debug\net10.0\AssignmentOpps2.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\bin\Debug\net10.0\AssignmentOpps2.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\bin\Debug\net10.0\AssignmentOpps2.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\refint\AssignmentOpps2.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\AssignmentOpps2.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Day4SolutionsOpps\AssignmentOpps2\obj\Debug\net10.0\ref\AssignmentOpps2.dll

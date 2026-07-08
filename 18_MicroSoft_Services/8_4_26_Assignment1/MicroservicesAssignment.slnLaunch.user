@@ -1,0 +1,43 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "APIGateway\\APIGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebMVCApp\\WebMVCApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AuthService\\AuthService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BatchService\\BatchService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EnrollmentService\\EnrollmentService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PaymentService\\PaymentService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "StudentService\\StudentService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TrainerService\\TrainerService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CourseService\\CourseService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

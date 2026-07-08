@@ -1,0 +1,12 @@
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\bin\Debug\net10.0\18_Rock_Paper_Sisorrs.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\bin\Debug\net10.0\18_Rock_Paper_Sisorrs.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\bin\Debug\net10.0\18_Rock_Paper_Sisorrs.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\refint\18_Rock_Paper_Sisorrs.dll
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\18_Rock_Paper_Sisorrs.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\19_Rock_Paper_Sisorrs\obj\Debug\net10.0\ref\18_Rock_Paper_Sisorrs.dll

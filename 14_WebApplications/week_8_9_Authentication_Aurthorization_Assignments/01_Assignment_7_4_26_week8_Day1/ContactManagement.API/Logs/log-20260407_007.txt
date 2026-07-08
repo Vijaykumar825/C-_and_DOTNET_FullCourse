@@ -1,0 +1,82 @@
+2026-04-07 14:31:25.506 +05:30 [INF] User profile is available. Using 'C:\Users\Chinna\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-07 14:31:25.774 +05:30 [INF] Now listening on: https://localhost:7022
+2026-04-07 14:31:25.777 +05:30 [INF] Now listening on: http://localhost:5122
+2026-04-07 14:31:25.822 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-07 14:31:25.826 +05:30 [INF] Hosting environment: Development
+2026-04-07 14:31:25.828 +05:30 [INF] Content root path: D:\Training_For_Cognizant\14_WebApplications\7_4_26_Authentication_Aurthorization\01_Assignment_7_4_26\ContactManagement.API
+2026-04-07 14:31:44.485 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/ - null null
+2026-04-07 14:31:44.667 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/ - 404 null null 187.9115ms
+2026-04-07 14:31:44.686 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7022/, Response status code: 404
+2026-04-07 14:31:46.377 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/ - null null
+2026-04-07 14:31:46.391 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/ - 404 null null 13.9304ms
+2026-04-07 14:31:46.439 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7022/, Response status code: 404
+2026-04-07 14:31:46.508 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/ - null null
+2026-04-07 14:31:46.525 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/ - 404 null null 17.3953ms
+2026-04-07 14:31:46.537 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7022/, Response status code: 404
+2026-04-07 14:31:46.732 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/ - null null
+2026-04-07 14:31:46.747 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/ - 404 null null 15.2781ms
+2026-04-07 14:31:46.759 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7022/, Response status code: 404
+2026-04-07 14:31:51.106 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger - null null
+2026-04-07 14:31:51.120 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger - 301 null null 13.5854ms
+2026-04-07 14:31:51.124 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/index.html - null null
+2026-04-07 14:31:51.253 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/index.html - 200 null text/html;charset=utf-8 129.0509ms
+2026-04-07 14:31:51.292 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/swagger-ui.css - null null
+2026-04-07 14:31:51.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/swagger-ui-bundle.js - null null
+2026-04-07 14:31:51.301 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/index.js - null null
+2026-04-07 14:31:51.301 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-07 14:31:51.358 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/index.js - 200 null application/javascript;charset=utf-8 56.3719ms
+2026-04-07 14:31:51.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/index.css - null null
+2026-04-07 14:31:51.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/swagger-ui-standalone-preset.js - null null
+2026-04-07 14:31:51.348 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/_vs/browserLink - null null
+2026-04-07 14:31:51.417 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 115.7651ms
+2026-04-07 14:31:51.418 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/swagger-ui.css - 200 26479 text/css 126.2416ms
+2026-04-07 14:31:51.418 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/swagger-ui-bundle.js - 200 418181 text/javascript 119.2796ms
+2026-04-07 14:31:51.464 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/index.css - 200 152 text/css 165.9505ms
+2026-04-07 14:31:51.472 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 172.6354ms
+2026-04-07 14:31:51.546 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/_vs/browserLink - 200 null text/javascript; charset=UTF-8 198.3232ms
+2026-04-07 14:31:51.593 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/v1/swagger.json - null null
+2026-04-07 14:31:51.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/swagger/favicon-32x32.png - null null
+2026-04-07 14:31:51.617 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 24.2993ms
+2026-04-07 14:31:51.619 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/swagger/favicon-32x32.png - 200 628 image/png 10.1903ms
+2026-04-07 14:32:56.071 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:56.126 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:56.136 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:56.145 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 74.2621ms
+2026-04-07 14:32:57.785 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:57.804 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:57.807 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:57.812 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 26.678ms
+2026-04-07 14:32:57.949 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:57.967 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:57.971 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:57.978 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 29.419ms
+2026-04-07 14:32:58.181 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:58.203 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.207 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.215 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 34.1747ms
+2026-04-07 14:32:58.775 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:58.815 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.831 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.845 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 69.3374ms
+2026-04-07 14:32:58.912 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:58.924 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.928 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:58.931 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 19.2305ms
+2026-04-07 14:32:59.046 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:59.059 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.064 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.069 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 23.5633ms
+2026-04-07 14:32:59.225 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:59.251 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.260 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.266 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 41.0078ms
+2026-04-07 14:32:59.443 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7022/api/auth/register - null null
+2026-04-07 14:32:59.471 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.481 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-07 14:32:59.488 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7022/api/auth/register - 405 null null 44.5601ms
+2026-04-07 14:33:54.349 +05:30 [INF] User profile is available. Using 'C:\Users\Chinna\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-07 14:33:54.664 +05:30 [INF] Now listening on: https://localhost:7022
+2026-04-07 14:33:54.670 +05:30 [INF] Now listening on: http://localhost:5122
+2026-04-07 14:33:54.734 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-07 14:33:54.738 +05:30 [INF] Hosting environment: Development
+2026-04-07 14:33:54.741 +05:30 [INF] Content root path: D:\Training_For_Cognizant\14_WebApplications\7_4_26_Authentication_Aurthorization\01_Assignment_7_4_26\ContactManagement.API

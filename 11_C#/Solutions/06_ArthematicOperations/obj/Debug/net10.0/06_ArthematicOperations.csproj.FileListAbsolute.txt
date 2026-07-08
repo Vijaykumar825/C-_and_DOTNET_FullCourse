@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\bin\Debug\net10.0\06_ArthematicOperations.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\bin\Debug\net10.0\06_ArthematicOperations.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\bin\Debug\net10.0\06_ArthematicOperations.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\bin\Debug\net10.0\06_ArthematicOperations.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\bin\Debug\net10.0\06_ArthematicOperations.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\refint\06_ArthematicOperations.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\06_ArthematicOperations.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\06_ArthematicOperations\obj\Debug\net10.0\ref\06_ArthematicOperations.dll

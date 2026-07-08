@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.api\\services\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\services\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.tests\\integration\\employeeintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|solutionrelative:ems.tests\\integration\\employeeintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.tests\\controllers\\employeescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|solutionrelative:ems.tests\\controllers\\employeescontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483552E8-6602-ABE0-B4DB-36EC894E0E51}|EMS.Tests\\EMS.Tests.csproj|solutionrelative:ems.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|d:\\training_for_cognizant\\10_mini_projects\\batch2_addakulavijaykumar_employeemanagementsystem-ii\\ems.api\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Services\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Services\\EmployeeRepository.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Services\\EmployeeRepository.cs",
+              "RelativeToolTip": "EMS.API\\Services\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T04:13:49.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeIntegrationTests.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "RelativeDocumentMoniker": "EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "RelativeToolTip": "EMS.Tests\\Integration\\EmployeeIntegrationTests.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:45:56.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesControllerTests.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "RelativeDocumentMoniker": "EMS.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "RelativeToolTip": "EMS.Tests\\Controllers\\EmployeesControllerTests.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:45:03.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EMS.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "EMS.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T11:44:55.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EMS.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:57:58.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Models\\AppUser.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Models\\AppUser.cs",
+              "RelativeToolTip": "EMS.API\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:57:53.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Program.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\10_Mini_Projects\\Batch2_AddakulaVijayKumar_EmployeeManagementSystem-II\\EMS.API\\Program.cs",
+              "RelativeToolTip": "EMS.API\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T03:40:18.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\bin\Debug\net10.0\24_ParametersKeyWords.exe
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\bin\Debug\net10.0\24_ParametersKeyWords.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\bin\Debug\net10.0\24_ParametersKeyWords.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\bin\Debug\net10.0\24_ParametersKeyWords.dll
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\bin\Debug\net10.0\24_ParametersKeyWords.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.dll
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\refint\24_ParametersKeyWords.dll
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\24_ParametersKeyWords.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\24_ParametersKeyWords\obj\Debug\net10.0\ref\24_ParametersKeyWords.dll

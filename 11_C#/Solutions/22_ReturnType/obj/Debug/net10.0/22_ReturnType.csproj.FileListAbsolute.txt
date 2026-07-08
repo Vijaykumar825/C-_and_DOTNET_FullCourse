@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\bin\Debug\net10.0\22_ReturnType.exe
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\bin\Debug\net10.0\22_ReturnType.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\bin\Debug\net10.0\22_ReturnType.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\bin\Debug\net10.0\22_ReturnType.dll
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\bin\Debug\net10.0\22_ReturnType.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.dll
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\refint\22_ReturnType.dll
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\22_ReturnType.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\22_ReturnType\obj\Debug\net10.0\ref\22_ReturnType.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "30_Obejects/1.0.0": {
+        "runtime": {
+          "30_Obejects.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "30_Obejects/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

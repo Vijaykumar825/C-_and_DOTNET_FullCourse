@@ -1,0 +1,50 @@
+@model WebMVCApp.Models.Batch
+
+@{
+    ViewData["Title"] = "Cohort Specs";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-7 col-lg-6">
+        <div class="card p-5 border-0 shadow-2xl overflow-hidden">
+            <div class="mb-5">
+                <div class="float-end">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 border border-primary border-opacity-25">ACTIVE NODE</span>
+                </div>
+                <h1 class="fw-black mb-1">Batch Specs</h1>
+                <p class="text-muted">Structural metadata for current cohort</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">System ID</label>
+                    <div class="fw-bold font-monospace text-primary">#BT-@Model.BatchId</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Service Link</label>
+                    <div class="fw-bold">PRG-00@Model.CourseID</div>
+                </div>
+                <div class="col-12">
+                    <hr class="border-secondary opacity-25" />
+                </div>
+                <div class="col-12">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Batch Label</label>
+                    <div class="h4 fw-black text-white">@Model.BatchName</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Launch Sequence</label>
+                    <div class="text-white">@Model.StartDate.ToString("MMMM dd, yyyy")</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Max Capacity</label>
+                    <div class="text-white">@Model.Capacity Enrollees</div>
+                </div>
+            </div>
+
+            <div class="d-flex gap-3 pt-3">
+                <a asp-action="Edit" asp-route-id="@Model.BatchId" class="btn btn-primary flex-grow-1 py-3">Modify Node</a>
+                <a asp-action="Index" class="btn btn-outline-light px-4 py-3">Return to Matrix</a>
+            </div>
+        </div>
+    </div>
+</div>

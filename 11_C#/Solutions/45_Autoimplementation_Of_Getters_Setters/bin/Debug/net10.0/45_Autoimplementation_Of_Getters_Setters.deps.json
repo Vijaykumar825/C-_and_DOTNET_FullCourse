@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "45_Autoimplementation_Of_Getters_Setters/1.0.0": {
+        "runtime": {
+          "45_Autoimplementation_Of_Getters_Setters.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "45_Autoimplementation_Of_Getters_Setters/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

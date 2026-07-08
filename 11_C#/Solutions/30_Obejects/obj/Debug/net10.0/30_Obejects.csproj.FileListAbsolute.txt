@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\bin\Debug\net10.0\30_Obejects.exe
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\bin\Debug\net10.0\30_Obejects.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\bin\Debug\net10.0\30_Obejects.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\bin\Debug\net10.0\30_Obejects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\bin\Debug\net10.0\30_Obejects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\refint\30_Obejects.dll
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\30_Obejects.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\30_Obejects\obj\Debug\net10.0\ref\30_Obejects.dll

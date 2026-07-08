@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\bin\Debug\net10.0\29_ClassMethods.exe
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\bin\Debug\net10.0\29_ClassMethods.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\bin\Debug\net10.0\29_ClassMethods.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\bin\Debug\net10.0\29_ClassMethods.dll
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\bin\Debug\net10.0\29_ClassMethods.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.dll
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\refint\29_ClassMethods.dll
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\29_ClassMethods.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\29_ClassMethods\obj\Debug\net10.0\ref\29_ClassMethods.dll

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\bin\Debug\net10.0\32_StaticModifiers.exe
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\bin\Debug\net10.0\32_StaticModifiers.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\bin\Debug\net10.0\32_StaticModifiers.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\bin\Debug\net10.0\32_StaticModifiers.dll
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\bin\Debug\net10.0\32_StaticModifiers.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.dll
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\refint\32_StaticModifiers.dll
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\32_StaticModifiers.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\32_StaticModifiers\obj\Debug\net10.0\ref\32_StaticModifiers.dll

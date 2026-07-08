@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|APIGateway\\APIGateway.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{ABE66B30-BD47-A7B2-B17B-5BA67959B026}|APIGateway\\APIGateway.csproj|solutionrelative:apigateway\\apigateway.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\courseservice\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|solutionrelative:courseservice\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\courseservice\\data\\coursedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|solutionrelative:courseservice\\data\\coursedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\authservice\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\authservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\courseservice\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|solutionrelative:courseservice\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\courseservice\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|solutionrelative:courseservice\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\courseservice\\repositories\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA903A8-9A12-10D0-F5F6-1A74B8D11DED}|CourseService\\CourseService.csproj|solutionrelative:courseservice\\repositories\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\trainerservice\\repositories\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|solutionrelative:trainerservice\\repositories\\trainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\trainerservice\\repositories\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|solutionrelative:trainerservice\\repositories\\itrainerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\trainerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EBDB8E1-6676-B87C-E06F-D307C27805E6}|TrainerService\\TrainerService.csproj|solutionrelative:trainerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\webmvcapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|solutionrelative:webmvcapp\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\webmvcapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|solutionrelative:webmvcapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\webmvcapp\\models\\coursebatchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|solutionrelative:webmvcapp\\models\\coursebatchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\webmvcapp\\models\\commonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|solutionrelative:webmvcapp\\models\\commonmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\webmvcapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B1D3794-0537-66A2-8546-8BB74CFB6213}|WebMVCApp\\WebMVCApp.csproj|solutionrelative:webmvcapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38EB5D49-9015-F570-7702-4CB0AB1D4288}|EnrollmentService\\EnrollmentService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\enrollmentservice\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38EB5D49-9015-F570-7702-4CB0AB1D4288}|EnrollmentService\\EnrollmentService.csproj|solutionrelative:enrollmentservice\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|d:\\training_for_cognizant\\18_microsoft_services\\8_4_26_assignment1\\authservice\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDAB7B3-DE4F-6FF5-06F0-D824F083F1AF}|AuthService\\AuthService.csproj|solutionrelative:authservice\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "APIGateway",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\APIGateway\\APIGateway.csproj",
+              "RelativeDocumentMoniker": "APIGateway\\APIGateway.csproj",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\APIGateway\\APIGateway.csproj",
+              "RelativeToolTip": "APIGateway\\APIGateway.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T11:23:33.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CourseService\\Models\\Course.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Models\\Course.cs",
+              "RelativeToolTip": "CourseService\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T09:30:26.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseDbContext.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Data\\CourseDbContext.cs",
+              "RelativeDocumentMoniker": "CourseService\\Data\\CourseDbContext.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Data\\CourseDbContext.cs",
+              "RelativeToolTip": "CourseService\\Data\\CourseDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T09:30:15.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\Login.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Models\\Login.cs",
+              "RelativeToolTip": "AuthService\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T10:16:01.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "CourseService\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "CourseService\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:38:28.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Repositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "CourseService\\Repositories\\CourseRepository.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Repositories\\CourseRepository.cs",
+              "RelativeToolTip": "CourseService\\Repositories\\CourseRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:38:14.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Repositories\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "CourseService\\Repositories\\ICourseRepository.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\CourseService\\Repositories\\ICourseRepository.cs",
+              "RelativeToolTip": "CourseService\\Repositories\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:38:10.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrainerRepository.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Repositories\\TrainerRepository.cs",
+              "RelativeDocumentMoniker": "TrainerService\\Repositories\\TrainerRepository.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Repositories\\TrainerRepository.cs",
+              "RelativeToolTip": "TrainerService\\Repositories\\TrainerRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:37:39.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITrainerRepository.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Repositories\\ITrainerRepository.cs",
+              "RelativeDocumentMoniker": "TrainerService\\Repositories\\ITrainerRepository.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Repositories\\ITrainerRepository.cs",
+              "RelativeToolTip": "TrainerService\\Repositories\\ITrainerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:37:37.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CommonModels.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\CommonModels.cs",
+              "RelativeDocumentMoniker": "WebMVCApp\\Models\\CommonModels.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\CommonModels.cs",
+              "RelativeToolTip": "WebMVCApp\\Models\\CommonModels.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T09:37:11.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebMVCApp\\Models\\Student.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\Student.cs",
+              "RelativeToolTip": "WebMVCApp\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:47:23.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebMVCApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebMVCApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:47:22.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseBatchViewModel.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\CourseBatchViewModel.cs",
+              "RelativeDocumentMoniker": "WebMVCApp\\Models\\CourseBatchViewModel.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Models\\CourseBatchViewModel.cs",
+              "RelativeToolTip": "WebMVCApp\\Models\\CourseBatchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:47:21.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Program.cs",
+              "RelativeDocumentMoniker": "WebMVCApp\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\WebMVCApp\\Program.cs",
+              "RelativeToolTip": "WebMVCApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T08:47:09.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "AuthService\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Program.cs",
+              "RelativeToolTip": "AuthService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:34:11.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthService\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:33:58.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "AuthService\\Data\\AuthDbContext.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "AuthService\\Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:33:55.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AuthService\\Models\\User.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\AuthService\\Models\\User.cs",
+              "RelativeToolTip": "AuthService\\Models\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:30:41.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\EnrollmentService\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "EnrollmentService\\Models\\Enrollment.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\EnrollmentService\\Models\\Enrollment.cs",
+              "RelativeToolTip": "EnrollmentService\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T05:30:07.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Program.cs",
+              "RelativeDocumentMoniker": "TrainerService\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\18_MicroSoft_Services\\8_4_26_Assignment1\\TrainerService\\Program.cs",
+              "RelativeToolTip": "TrainerService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T06:59:47.368Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

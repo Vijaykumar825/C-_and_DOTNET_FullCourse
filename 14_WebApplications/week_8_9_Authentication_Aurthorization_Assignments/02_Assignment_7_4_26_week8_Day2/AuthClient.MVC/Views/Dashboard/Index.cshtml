@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="card p-4">
+    <h1 class="display-4 text-primary">User Dashboard</h1>
+    <p class="lead">Welcome, <strong>@User.Identity!.Name</strong>!</p>
+    <hr />
+    <h3>Protected API Data:</h3>
+    <div class="alert alert-info">
+        @ViewBag.ApiData
+    </div>
+    <p>This page is only accessible to logged-in users. Your JWT token was used to fetch the data above from the Secure Web API.</p>
+</div>

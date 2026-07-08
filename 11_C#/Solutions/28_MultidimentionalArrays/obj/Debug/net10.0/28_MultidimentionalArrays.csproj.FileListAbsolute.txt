@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\bin\Debug\net10.0\28_MultidimentionalArrays.exe
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\bin\Debug\net10.0\28_MultidimentionalArrays.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\bin\Debug\net10.0\28_MultidimentionalArrays.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\bin\Debug\net10.0\28_MultidimentionalArrays.dll
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\bin\Debug\net10.0\28_MultidimentionalArrays.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.dll
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\refint\28_MultidimentionalArrays.dll
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\28_MultidimentionalArrays.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\28_MultidimentionalArrays\obj\Debug\net10.0\ref\28_MultidimentionalArrays.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "18_Rock_Paper_Sisorrs/1.0.0": {
+        "runtime": {
+          "18_Rock_Paper_Sisorrs.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "18_Rock_Paper_Sisorrs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

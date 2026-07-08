@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\bin\Debug\net10.0\51_PalindromeOrNot.exe
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\bin\Debug\net10.0\51_PalindromeOrNot.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\bin\Debug\net10.0\51_PalindromeOrNot.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\bin\Debug\net10.0\51_PalindromeOrNot.dll
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\bin\Debug\net10.0\51_PalindromeOrNot.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.dll
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\refint\51_PalindromeOrNot.dll
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\51_PalindromeOrNot.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\51_PalindromeOrNot\obj\Debug\net10.0\ref\51_PalindromeOrNot.dll

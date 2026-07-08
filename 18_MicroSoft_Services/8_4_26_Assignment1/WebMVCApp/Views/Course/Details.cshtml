@@ -1,0 +1,46 @@
+@model WebMVCApp.Models.Course
+
+@{
+    ViewData["Title"] = "Program Specs";
+}
+
+<div class="row justify-content-center animate-fade-in">
+    <div class="col-md-7 col-lg-6">
+        <div class="card p-5 border-0 shadow-2xl overflow-hidden">
+            <div class="mb-5">
+                <div class="float-end">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 border border-primary border-opacity-25">STABLE BUILD</span>
+                </div>
+                <h1 class="fw-black mb-1">Curriculum Specs</h1>
+                <p class="text-muted">Detailed parameters for educational track</p>
+            </div>
+
+            <div class="row g-4 mb-5">
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Internal Reference</label>
+                    <div class="fw-bold font-monospace text-primary">#PRG-@Model.CourseId</div>
+                </div>
+                <div class="col-6">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Timeline</label>
+                    <div class="fw-bold">@Model.Duration Sequences (Weeks)</div>
+                </div>
+                <div class="col-12">
+                    <hr class="border-secondary opacity-25" />
+                </div>
+                <div class="col-12">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Formal Listing</label>
+                    <div class="h4 fw-black text-white">@Model.CourseName</div>
+                </div>
+                <div class="col-12">
+                    <label class="text-muted smaller text-uppercase fw-bold d-block mb-1">Syllabus Manifest</label>
+                    <div class="text-white bg-dark bg-opacity-25 p-3 rounded border border-secondary border-opacity-10">@Model.Details</div>
+                </div>
+            </div>
+
+            <div class="d-flex gap-3 pt-3">
+                <a asp-action="Edit" asp-route-id="@Model.CourseId" class="btn btn-primary flex-grow-1 py-3">Modify Curriculum</a>
+                <a asp-action="Index" class="btn btn-outline-light px-4 py-3">Return to Curricula</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "23_MethodOverloading/1.0.0": {
+        "runtime": {
+          "23_MethodOverloading.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "23_MethodOverloading/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

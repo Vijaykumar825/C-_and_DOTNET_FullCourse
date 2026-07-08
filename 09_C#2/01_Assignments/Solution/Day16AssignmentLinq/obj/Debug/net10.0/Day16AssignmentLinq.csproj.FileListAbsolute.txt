@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\bin\Debug\net10.0\Day16AssignmentLinq.exe
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\bin\Debug\net10.0\Day16AssignmentLinq.deps.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\bin\Debug\net10.0\Day16AssignmentLinq.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\bin\Debug\net10.0\Day16AssignmentLinq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\bin\Debug\net10.0\Day16AssignmentLinq.pdb
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.sourcelink.json
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\refint\Day16AssignmentLinq.dll
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.pdb
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\Day16AssignmentLinq.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#2\01_Assignments\Solution\Day16AssignmentLinq\obj\Debug\net10.0\ref\Day16AssignmentLinq.dll

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\bin\Debug\net10.0\25_ExceptionHandiling.exe
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\bin\Debug\net10.0\25_ExceptionHandiling.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\bin\Debug\net10.0\25_ExceptionHandiling.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\bin\Debug\net10.0\25_ExceptionHandiling.dll
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\bin\Debug\net10.0\25_ExceptionHandiling.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.dll
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\refint\25_ExceptionHandiling.dll
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\25_ExceptionHandiling.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\25_ExceptionHandiling\obj\Debug\net10.0\ref\25_ExceptionHandiling.dll

@@ -1,0 +1,184 @@
+[
+    {
+        "id": "INC001",
+        "title": "Database connection timeout on prod-db01",
+        "description": "The production database is down. Connection is failing.",
+        "severity": "critical",
+        "assigned_team": "infra",
+        "timestamp": "2024-06-10T09:15:00+00:00",
+        "ticket_ids": {
+            "snow": "7973493083f40310fb48f5a6feaad3a5",
+            "jira": "KAN-21",
+            "azure": "AZURE-001"
+        },
+        "type": "app"
+    },
+    {
+        "id": "INC002",
+        "title": "Suspicious login attempts from unknown IP",
+        "description": "Multiple unauthorized login attempts detected.",
+        "severity": "low",
+        "assigned_team": "security",
+        "timestamp": "2024-06-10T09:45:00+00:00",
+        "ticket_ids": {
+            "snow": "3673493083f40310fb48f5a6feaad3e7",
+            "jira": "KAN-22",
+            "azure": "AZURE-002"
+        },
+        "type": "security"
+    },
+    {
+        "id": "INC003",
+        "title": "Checkout service returning NullPointerException",
+        "description": "Failing to checkout. Error code shows an exception.",
+        "severity": "high",
+        "assigned_team": "backend",
+        "timestamp": "2024-06-10T10:05:00+00:00",
+        "ticket_ids": {
+            "snow": "df73893083f40310fb48f5a6feaad387",
+            "jira": "KAN-23",
+            "azure": "AZURE-003"
+        },
+        "type": "app"
+    },
+    {
+        "id": "INC004",
+        "title": "Network switch offline in DC rack B",
+        "description": "Critical outage on switch 4.",
+        "severity": "critical",
+        "assigned_team": "infra",
+        "timestamp": "2024-06-10T10:20:00+00:00",
+        "ticket_ids": {
+            "snow": "4c83893083f40310fb48f5a6feaad3eb",
+            "jira": "KAN-24",
+            "azure": "AZURE-004"
+        },
+        "type": "network"
+    },
+    {
+        "id": "INC005",
+        "title": "Ransomware signature detected on workstation",
+        "description": "Critical security breach on employee laptop.",
+        "severity": "critical",
+        "assigned_team": "security",
+        "timestamp": "2024-06-10T10:45:00+00:00",
+        "ticket_ids": {
+            "snow": "7483c93083f40310fb48f5a6feaad3be",
+            "jira": "KAN-25",
+            "azure": "AZURE-005"
+        },
+        "type": "security"
+    },
+    {
+        "id": "INC006",
+        "title": "Payment gateway timeout \u2014 Stripe API HTTP-503",
+        "description": "503 returned when accessing Stripe.",
+        "severity": "high",
+        "assigned_team": "backend",
+        "timestamp": "2024-06-10T11:00:00+00:00",
+        "ticket_ids": {
+            "snow": "19830d3083f40310fb48f5a6feaad36b",
+            "jira": "KAN-26",
+            "azure": "AZURE-006"
+        },
+        "type": "app"
+    },
+    {
+        "id": "INC007",
+        "title": "Intermittent packet loss on VLAN 30",
+        "description": "Some packets are dropping.",
+        "severity": "medium",
+        "assigned_team": "infra",
+        "timestamp": "2024-06-10T11:30:00+00:00",
+        "ticket_ids": {
+            "snow": "0e834d3083f40310fb48f5a6feaad30c",
+            "jira": "KAN-27",
+            "azure": "AZURE-007"
+        },
+        "type": "network"
+    },
+    {
+        "id": "INC008",
+        "title": "Phishing email reported by 3 employees",
+        "description": "A warning about phishing attempts.",
+        "severity": "medium",
+        "assigned_team": "security",
+        "timestamp": "2024-06-10T11:50:00+00:00",
+        "ticket_ids": {
+            "snow": "7e834d3083f40310fb48f5a6feaad36f",
+            "jira": "KAN-28",
+            "azure": "AZURE-008"
+        },
+        "type": "security"
+    },
+    {
+        "id": "INC009",
+        "title": "API response slow \u2014 P95 latency 4.2s",
+        "description": "Performance is degraded.",
+        "severity": "medium",
+        "assigned_team": "backend",
+        "timestamp": "2024-06-10T12:10:00+00:00",
+        "ticket_ids": {
+            "snow": "5b838d3083f40310fb48f5a6feaad310",
+            "jira": "KAN-29",
+            "azure": "AZURE-009"
+        },
+        "type": "general"
+    },
+    {
+        "id": "INC010",
+        "title": "Scheduled job failed \u2014 non-production env",
+        "description": "Minor exception in cron job.",
+        "severity": "low",
+        "assigned_team": "backend",
+        "timestamp": "2024-06-10T12:30:00+00:00",
+        "ticket_ids": {
+            "snow": "08938d3083f40310fb48f5a6feaad3ef",
+            "jira": "KAN-30",
+            "azure": "AZURE-010"
+        },
+        "type": "app"
+    },
+    {
+        "id": "INC011",
+        "title": "Minor firewall rule misconfiguration found",
+        "description": "Low severity issue with rules.",
+        "severity": "low",
+        "assigned_team": "security",
+        "timestamp": "2024-06-10T13:00:00+00:00",
+        "ticket_ids": {
+            "snow": "2c93cd3083f40310fb48f5a6feaad320",
+            "jira": "KAN-31",
+            "azure": "AZURE-011"
+        },
+        "type": "network"
+    },
+    {
+        "id": "INC012",
+        "title": "DNS resolution intermittent on 10.2.0.0/16",
+        "description": "Slow lookup of domains.",
+        "severity": "medium",
+        "assigned_team": "infra",
+        "timestamp": "2024-06-10T13:30:00+00:00",
+        "ticket_ids": {
+            "snow": "dd93cd3083f40310fb48f5a6feaad35d",
+            "jira": "KAN-32",
+            "azure": "AZURE-012"
+        },
+        "type": "network"
+    },
+    {
+        "id": "INC0013",
+        "title": "None of your business",
+        "description": "None of your business.",
+        "severity": "low",
+        "assigned_team": "backend",
+        "timestamp": "2024-06-10T11:00:00+00:00",
+        "ticket_ids": {
+            "snow": "3193cd3083f40310fb48f5a6feaad3c1",
+            "jira": "KAN-33",
+            "azure": "AZURE-013"
+        },
+        "type": "general"
+    }
+]

@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\bin\Debug\net10.0\First_project.exe
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\bin\Debug\net10.0\First_project.deps.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\bin\Debug\net10.0\First_project.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\bin\Debug\net10.0\First_project.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\bin\Debug\net10.0\First_project.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.sourcelink.json
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\refint\First_project.dll
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.pdb
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\First_project.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\01_Assignments\Solutions\First_project\obj\Debug\net10.0\ref\First_project.dll

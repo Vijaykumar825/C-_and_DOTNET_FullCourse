@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\bin\Debug\net10.0\EmployeeApp.exe
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\bin\Debug\net10.0\EmployeeApp.deps.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\bin\Debug\net10.0\EmployeeApp.runtimeconfig.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\bin\Debug\net10.0\EmployeeApp.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\bin\Debug\net10.0\EmployeeApp.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.AssemblyInfo.cs
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.sourcelink.json
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\refint\EmployeeApp.dll
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.pdb
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\EmployeeApp.genruntimeconfig.cache
+D:\Training_For_Cognizant\09_C#\Day4-C#\solutionofdllass\EmployeeApp\obj\Debug\net10.0\ref\EmployeeApp.dll

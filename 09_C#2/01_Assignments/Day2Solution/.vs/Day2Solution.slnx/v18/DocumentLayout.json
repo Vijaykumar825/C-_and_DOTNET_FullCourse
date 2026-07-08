@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day2Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8054954-BAAA-4726-8AED-37AE83E27DD7}|Day2Solution\\Day2Solution.csproj|d:\\training_for_cognizant\\11_c#\\01_assignments\\day2solution\\day2solution\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8054954-BAAA-4726-8AED-37AE83E27DD7}|Day2Solution\\Day2Solution.csproj|solutionrelative:day2solution\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day2Solution\\Day2Solution\\Program.cs",
+              "RelativeDocumentMoniker": "Day2Solution\\Program.cs",
+              "ToolTip": "D:\\Training_For_Cognizant\\11_C#\\01_Assignments\\Day2Solution\\Day2Solution\\Program.cs",
+              "RelativeToolTip": "Day2Solution\\Program.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:19:19.921Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

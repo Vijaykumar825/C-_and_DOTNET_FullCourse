@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\bin\Debug\net10.0\46_Enums.exe
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\bin\Debug\net10.0\46_Enums.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\bin\Debug\net10.0\46_Enums.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\bin\Debug\net10.0\46_Enums.dll
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\bin\Debug\net10.0\46_Enums.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.dll
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\refint\46_Enums.dll
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\46_Enums.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\46_Enums\obj\Debug\net10.0\ref\46_Enums.dll

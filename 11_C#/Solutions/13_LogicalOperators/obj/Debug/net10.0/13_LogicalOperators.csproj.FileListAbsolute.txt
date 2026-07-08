@@ -1,0 +1,15 @@
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\bin\Debug\net10.0\13_LogicalOperators.exe
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\bin\Debug\net10.0\13_LogicalOperators.deps.json
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\bin\Debug\net10.0\13_LogicalOperators.runtimeconfig.json
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\bin\Debug\net10.0\13_LogicalOperators.dll
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\bin\Debug\net10.0\13_LogicalOperators.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.AssemblyInfoInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.AssemblyInfo.cs
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.csproj.CoreCompileInputs.cache
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.sourcelink.json
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.dll
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\refint\13_LogicalOperators.dll
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.pdb
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\13_LogicalOperators.genruntimeconfig.cache
+D:\Training_For_Cognizant\11_C#\Solutions\13_LogicalOperators\obj\Debug\net10.0\ref\13_LogicalOperators.dll
